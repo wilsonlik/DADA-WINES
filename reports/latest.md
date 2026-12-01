@@ -1,187 +1,265 @@
-# DADA WINES 每日更新报告 — 2026-11-30
-更新时间 2026-11-30 09:42 (新加坡时间)
+# DADA WINES 每日更新报告 — 2026-12-01
+更新时间 2026-12-01 17:27 (新加坡时间)
 
 ## 概览
-- 产品总数：18,607 → **18,593**（-14）
-- 新上架 27，下架 41，涨价 6，降价 13，库存变动 37，新增评分 1
-- 目前售罄 2190，限量/询价 965，有货 15438
+- 产品总数：18,593 → **18,593**（+0）
+- 新上架 78，下架 79，涨价 28，降价 56，库存变动 45，新增评分 0
+- 目前售罄 2214，限量/询价 960，有货 15419
 
 ## 来源站抓取状态
-- Pivene：✅ 成功，1,200 条（上次 1,199）
-- Crystal Wines：✅ 成功，1,273 条（上次 1,267）
-- Cornerstone：✅ 成功，1,740 条（上次 1,740）
-- Grand Vin：✅ 成功，1,675 条（上次 1,675）
-- Vinum：✅ 成功，1,825 条（上次 1,825）
-- Wine Culture：✅ 成功，2,016 条（上次 2,017）
-- 1855 The Bottle Shop：✅ 成功，1,697 条（上次 1,698）
-- Angra：✅ 成功，938 条（上次 938）
+- Pivene：✅ 成功，1,193 条（上次 1,200）
+- Crystal Wines：✅ 成功，1,289 条（上次 1,273）
+- Cornerstone：✅ 成功，1,721 条（上次 1,740）
+- Grand Vin：✅ 成功，1,676 条（上次 1,675）
+- Vinum：✅ 成功，1,824 条（上次 1,825）
+- Wine Culture：✅ 成功，2,003 条（上次 2,016）
+- 1855 The Bottle Shop：✅ 成功，1,719 条（上次 1,697）
+- Angra：✅ 成功，937 条（上次 938）
 - Wine Connection：✅ 成功，496 条（上次 496）
-- Straits Wine：✅ 成功，217 条（上次 215）
-- Wines Online：✅ 成功，1,764 条（上次 1,765）
+- Straits Wine：✅ 成功，218 条（上次 217）
+- Wines Online：✅ 成功，1,764 条（上次 1,764）
 - Wines Wholesales：✅ 成功，2,833 条（上次 2,833）
 - Ponti：✅ 成功，1,200 条（上次 1,200）
 - Winehours：✅ 成功，1,903 条（上次 1,903）
-- Bottles & Bottles：✅ 成功，1,037 条（上次 1,066）
+- Bottles & Bottles：✅ 成功，1,048 条（上次 1,037）
 
-## 新上架（27）
-- La Rioja Alta Gran Reserva 890 2011*ETA:mid Dec — S$309 · 有货 · Crystal
-- Montes Purple Angel 2022 · 1.5 L — S$276 · 有货 · Crystal
-- Dvo Napa Valley Red 2020*Damaged Label — S$218 · 售罄 · Crystal
-- Domaine Felettig Chambolle Musigny les Fuees 2022 — S$174 · 售罄 · Crystal
-- La Rioja Alta Gran Reserva 904 2016*ETA:mid Dec — S$130 · 有货 · Crystal
-- Montes Purple Angel 2022 — S$128 · 有货 · Crystal
-- Louis Latour Gevrey Chambertin 2022 — S$104 · 售罄 · Crystal
-- Achenbach Luna Negra Trocken — S$96 · 有货 · Straits Wine
-- La Rioja Alta Vina Arana Gran Reserva 2017*ETA:mid Dec — S$82 · 有货 · Crystal
-- Achenbach Riesling Trocken 2025 — S$66 · 有货 · Straits Wine
-- La Rioja Alta Vina Ardanza Reserva 2020*ETA:mid Dec — S$65 · 有货 · Crystal
-- Pivene Wine Cooler Bag — S$58 · 有货 · Pivene
-- De Bortoli Melba Reserve Cabernet Sauvignon 2021 — S$54 · 有货 · Crystal
-- Jacques Boyd 2018 — S$52 · 售罄 · Crystal
-- La Rioja Alta Vina Alberdi Reserva 2021*ETA:mid Dec — S$48 · 有货 · Crystal
-- Reserve de Sociando Mallet 2016 — S$42 · 售罄 · Crystal
-- De Bortoli Noble One Botrytis Semillon 2018 · 375 ml — S$40 · 售罄 · Crystal
-- Clerico Langhe Nebbiolo Dop Capisme-E 2024 — S$40 · 有货 · Crystal
-- Montes Alpha Special Cuvee Cabernet Sauvignon 2021 — S$35 · 售罄 · Crystal
-- Montes Outer Limits Albarino 2025 — S$30 · 有货 · Crystal
-- La Spiaggia Sparkling Glera 2025 — S$30 · 有货 · Crystal
-- Lamole di Lamole Duelame Chianti Classico 2022 — S$29 · 售罄 · Crystal
-- Clerico Langhe Dolcetto Dop Visadi 2024 — S$26 · 有货 · Crystal
-- Kalleske Elenore Semillon 2024 — S$24 · 售罄 · Crystal
-- Marques de Caceres Rose 2024 — S$20 · 有货 · Crystal
-- De Bortoli Db Family Sel Merlot 2024 — S$18 · 有货 · Crystal
-- Beauchatel Cabernet Sauvignon 2021 · 375 ml — S$9 · 有货 · Crystal
+## 新上架（78）
+- D'Auvenay Mazis Chambertin 2000 — S$12,458 · 有货 · Wine Culture
+- Promontory by Harlan 2015 — S$1,425 · 有货 · 1855
+- Chateau Mouton Rothschild Pauillac *Pre-Arrival* 2005 — S$1,050 · 有货 · 1855
+- Chateau Figeac St-Emilion 2002 — S$375 · 有货 · 1855
+- Chateau Pichon Longueville Baron Pauillac 2007 — S$269 · 有货 · 1855
+- Albert Grivault Meursault Charmes Cuvee HDB Patriarche 2008 — S$227 · 有货 · Cornerstone
+- Ruffino Garzaia Rosso Superiore 2023 — S$219 · 有货 · Bottles & Bottles
+- Ruffino Garzaia Rosso Superiore 2023 — S$219 · 有货 · Bottles & Bottles
+- Frederic Esmonin Gevrey Chambertin Premier Cru Estournelles Saint Jacques 2023 — S$181 · 有货 · Cornerstone
+- El Enemigo As Bravas Malbec 2018 — S$175 · 有货 · 1855
+- Chateau Du Tertre Margaux 2005 — S$165 · 有货 · 1855
+- Chateau Giscours Margaux 2017 — S$132 · 有货 · 1855
+- Beaune Premier Cru Cuvee Dames Hospitalieres HDB Patriarche 2007 — S$124 · 有货 · Cornerstone
+- M&H ELEMENTS SHERRY Cask 0.70l (World Best Single Malt Whisky 2023) · 700 ml — S$121 · 有货 · Cornerstone
+- Vacheron Sancerre Chambrates Blanc 2024 — S$102 · 有货 · Grand Vin
+- Vacheron Sancerre Le Paradis Blanc 2024 — S$102 · 有货 · Grand Vin
+- Vacheron Sancerre Blanc "Les Romains" 2024 — S$100 · 售罄 · Grand Vin
+- Dows 20 Years Tawny Port — S$98 · 有货 · Bottles & Bottles
+- Chateau Chasse Spleen Moulis-en-Medoc 2019 — S$93 · 有货 · 1855
+- Poli - Cleopatra Moscato Oro Grappa 0.70l · 700 ml — S$92 · 限量/询价 · Cornerstone
+- Domaine Les Alexandrins Saint Joseph Les Ponts Rouge — S$87 · 有货 · Wines Wholesales
+- Paitin BASARIN Barbaresco 2019 — S$86 · 限量/询价 · Cornerstone
+- Remoissenet Santenay 1er Cru Beaurepaire Blanc 2024 — S$84 · 有货 · Grand Vin
+- Duemani Altrovino IGP Costa Toscana 2018 — S$83 · 有货 · 1855
+- Laphroaig 10YO Single Malt Whisky 0.70l · 700 ml — S$83 · 有货 · Cornerstone
+- Inniskillin Sparkling Wine With Icewine Dosage 2018 — S$81 · 有货 · Bottles & Bottles
+- Inniskillin Sparkling Wine With Icewine Dosage 2018 — S$81 · 有货 · Bottles & Bottles
+- La Rasina Brunello Di Montalcino 2019 — S$78 · 限量/询价 · Cornerstone
+- La Rasina Brunello Di Montalcino 2020 — S$78 · 有货 · Cornerstone
+- Domaine de La Choupette Santenay VIEILLES VIGNES ROUGE 2023 — S$74 · 有货 · Cornerstone
+- Vacheron Sancerre Rouge 2024 — S$70 · 售罄 · Grand Vin
+- Collefrisio In & Out Black Edition Montepulciano D'Abruzzo 2020 — S$66 · 有货 · Bottles & Bottles
+- Collefrisio In & Out Black Edition Montepulciano D'Abruzzo 2020 — S$66 · 有货 · Bottles & Bottles
+- De Kuyper Butterscotch Schnapps 0.70l · 700 ml — S$63 · 有货 · Cornerstone
+- Castello di MONSANTO Chianti Classico DOCG 2023 — S$57 · 有货 · Cornerstone
+- Collefrisio Limited Edition Ten Vintages Montepulciano D'Abruzzo 2021 — S$57 · 有货 · Bottles & Bottles
+- Collefrisio Limited Edition Ten Vintages Montepulciano D'Abruzzo 2021 — S$57 · 有货 · Bottles & Bottles
+- Tommasi, Ripasso Valpolicella Classico Superiore 2023 — S$57 · 售罄 · Pivene
+- Gregorio Martinez GRAN RESERVA DOC 2015 — S$52 · 有货 · Cornerstone
+- Uggiano Chianti Riserva DOCG 2022 — S$51 · 售罄 · Straits Wine
+- …另有 38 条，见 latest.json
 
-## 下架（41）
-- Claude Dugat Gevrey Chambertin 1er Cru 2016 — 原价 S$322 · Wine Culture
-- Ch Gazin 2010 — 原价 S$235 · Crystal
-- Laurent-Perrier Cuvee Rose Champagne NV — 原价 S$179 · Wines Online/Wines Wholesales
-- Ch Gazin 2018 — 原价 S$140 · Crystal
-- Helan Qingxue Jia Bei Lan Baby Feet Marselan 2020 — 原价 S$138 · 1855
-- Louis Latour Chablis les Clos Grands Cru 2022 — 原价 S$119 · Crystal
-- Albert Bichot Volnay 1Er Cru Cloles Santenots Domaine Du Pavillon 2024 — 原价 S$118 · Bottles & Bottles
-- Albert Bichot Volnay 1Er Cru Cloles Santenots Domaine Du Pavillon 2024 — 原价 S$118 · Bottles & Bottles
-- Chateau Talbot Saint Julien 2022 — 原价 S$114 · Bottles & Bottles
-- Albert Bichot Gevrey Chambertin La Justice 2022 — 原价 S$107 · Bottles & Bottles
-- Albert Bichot Gevrey Chambertin La Justice 2022 — 原价 S$107 · Bottles & Bottles
-- Zenato Amarone Della Valpolicella Classico 2019/2020 — 原价 S$107 · Bottles & Bottles
-- Zenato Amarone Della Valpolicella Classico 2019/2020 — 原价 S$107 · Bottles & Bottles
-- Laurent Perrier la Cuvee NV*event — 原价 S$98 · Crystal
-- Jean Louis Moissenet Bonnard Nuits Saint Georges 2023 — 原价 S$86 · Bottles & Bottles
-- Jean Louis Moissenet Bonnard Nuits Saint Georges 2023 — 原价 S$86 · Bottles & Bottles
-- Echo De Lynch Bages Pauillac 2022 — 原价 S$85 · Bottles & Bottles
-- Joseph Pascal Puligny Montrachet Rouge 2023 — 原价 S$82 · Bottles & Bottles
-- Silver Heights Jiayuan Marselan 2022 — 原价 S$67 · Crystal
-- Jean Louis Moissenet Bonnard Auxey Duresses 1Er Cru Les Duresses 2024 — 原价 S$61 · Bottles & Bottles
-- Jean Louis Moissenet Bonnard Auxey Duresses 1Er Cru Les Duresses 2024 — 原价 S$61 · Bottles & Bottles
-- Beni Di Batasiolo Barolo 2020 — 原价 S$57 · Bottles & Bottles
-- Beni Di Batasiolo Barolo 2020 — 原价 S$57 · Bottles & Bottles
-- Champagne Bauchet Origine Brut — 原价 S$54 · Bottles & Bottles
-- Nicolas Potel Chablis 2025 — 原价 S$41 · Bottles & Bottles
-- Nicolas Potel Chablis 2025 — 原价 S$41 · Bottles & Bottles
-- Nicolas Potel Petit Chablis 2025 — 原价 S$38 · Bottles & Bottles
-- Nicolas Potel Petit Chablis 2025 — 原价 S$38 · Bottles & Bottles
-- Katnook Estate Cabernet Sauvignon 2021 — 原价 S$36 · Crystal
-- Domaine Laroche Petit Chablis 2024 — 原价 S$36 · Bottles & Bottles
-- Louis Latour Chablis Ac 2024*Damaged Label — 原价 S$30 · Crystal
-- M Chapoutier Cotes Du Rhone Belleruche Blanc 2024 — 原价 S$30 · Bottles & Bottles
-- Vignobles Bourceau 990 Malbec 2023 — 原价 S$30 · Crystal
-- Clarendelle Rouge By Haut Brion 2016 — 原价 S$29 · Crystal
-- Trinity Hill Hawke's Bay the Trinity 2021 — 原价 S$29 · Crystal
-- JJ Hahn Reginald Shiraz Cabernet 2024 — 原价 S$28 · Bottles & Bottles
-- Santa Margherita Pinot Grigio 2022 — 原价 S$26 · Crystal
-- Louis Latour Chardonnay de L'Ardeche Blanc 2021 — 原价 S$26 · Crystal
-- Zenato Valpolicella DOC Superiore 2021 — 原价 S$25 · Crystal
-- Marques de Caceres Bio Red 2023 — 原价 S$23 · Crystal
-- …另有 1 条，见 latest.json
+## 下架（79）
+- Armand Rousseau Mazis Chambertin Grand Cru 2010 — 原价 S$1,706 · Wine Culture
+- Hubert Lamy Saint Aubin 1er Cru En Remilly 2022 3L · 3 L — 原价 S$1,252 · Wine Culture
+- Alter Ego de Palmer - Margaux 2017 750ML (OWC of 6 bottles) — 原价 S$816 · Pivene
+- Puyanche Blanc - Francs Cotes de Bordeaux 2023 750ML (OCC of 12 bottles) — 原价 S$432 · Pivene
+- Tommasi, Amarone della Valpolicella Classico 2021 750ML (OCC of 6 bottles) — 原价 S$420 · Pivene
+- Jerome Castagnier Corton Charlemagne Grand Cru 2022 — 原价 S$418 · Wine Culture
+- Vega Sicilia, Valbuena No 5 2010 — 原价 S$415 · Pivene
+- Pavie 2017 (Ex-Chateau) — 原价 S$383 · Cornerstone
+- Vega Sicilia, Valbuena No 5 2007 — 原价 S$355 · Pivene
+- Vega Sicilia, Valbuena No 5 2018 — 原价 S$311 · Pivene
+- Camus Chambertin Grand Cru 2017 — 原价 S$275 · Cornerstone
+- D'Eugenie Vosne Romanee 2023 — 原价 S$190 · Wine Culture
+- Doyard Cuvee Clos De L'Abbaye 2019 — 原价 S$188 · Wine Culture
+- Chivas Regal 21 Year Old The Signature Blend ROYAL SALUTE 0.70l · 700 ml — 原价 S$165 · Cornerstone
+- Inchmurrin 18YO Single Malt Whisky 0.70l · 700 ml — 原价 S$155 · Cornerstone
+- Brigaldara AMARONE Della Valpolicella RISERVA 2013 — 原价 S$144 · Cornerstone
+- Brigaldara Amarone Della Valpolicella RISERVA 2016 — 原价 S$144 · Cornerstone
+- Brigaldara Amarone Della Valpolicella Riserva 2015 — 原价 S$144 · Cornerstone
+- Castello di Monsanto Il Poggio Chianti Classico GRAN SELEZIONE DOCG 2018 — 原价 S$122 · Cornerstone
+- Domaine de La Choupette Puligny Montrachet VIEILLES VIGNES BLANC 2023 — 原价 S$118 · Cornerstone
+- Domaine de La Choupette Puligny Montrachet VIEILLES VIGNES BLANC 2024 — 原价 S$118 · Cornerstone
+- Tortochot Gevrey Chambertin Champerrier Vieilles Vignes 2022 — 原价 S$106 · Wine Culture
+- Vacheron Sancerre Le Paradis Blanc 2022 — 原价 S$102 · Grand Vin
+- Vacheron Sancerre Blanc "Les Romains" 2022 — 原价 S$100 · Grand Vin
+- Remoissenet Santenay 1er Cru Beaurepaire Blanc 2022 — 原价 S$99 · Grand Vin
+- Dows 20 Years Tawny Port — 原价 S$98 · Bottles & Bottles
+- Famille Isabel Ferrando ChAteauneuf Du Pape Blanc 2017 — 原价 S$98 · Wine Culture
+- Masi Costasera Amarone Classico 2020/2021 — 原价 S$93 · Bottles & Bottles
+- Boroli Barolo del Comune di CASTIGLIONE FALLETTO DOCG 2021 — 原价 S$92 · Cornerstone
+- Remoissenet Santenay 1er Cru Beaurepaire Blanc 2020 — 原价 S$90 · Grand Vin
+- Domaine Les Alexandrins Saint Joseph Rouge — 原价 S$79 · Wines Wholesales
+- Alain Voge Saint Joseph Les Cotes 2022 — 原价 S$76 · Wine Culture
+- Weingut Knoll Riesling Loibner Smaragd 2023 — 原价 S$72 · Wine Culture
+- San Marzano Sessantanni Primitivo di Manduria Dop 2019 — 原价 S$71 · Angra
+- Barrail Saint Andre - Saint Emilion 2018 — 原价 S$66 · Pivene
+- Tenuta San Guido le Difese 2019 — 原价 S$66 · Angra
+- Fernet Branca 0.70l · 700 ml — 原价 S$59 · Cornerstone
+- Fernet Branca 0.70l · 700 ml — 原价 S$59 · Cornerstone
+- Collefrisio Limited Edition Ten Vintages Montepulciano D'Abruzzo 2019 — 原价 S$57 · Bottles & Bottles
+- Collefrisio Limited Edition Ten Vintages Montepulciano D'Abruzzo 2019 — 原价 S$57 · Bottles & Bottles
+- …另有 39 条，见 latest.json
 
-## 涨价（6）
-- Faustino Cava Brut Reserva Nv：S$22 → **S$35**（+59%）
-- Jackson Triggs Grand Reserve Entourage Blanc De Blanc 2017：S$62 → **S$88**（+42%）
-- Jackson Triggs Grand Reserve Entourage Blanc De Blanc 2017：S$62 → **S$88**（+42%）
-- Jackson Triggs Grand Reserve Entourage Blanc De Blanc 2017：S$62 → **S$88**（+42%）
-- The Macallan 15 Years Double Cask · 700 ml：S$277 → **S$308**（+11%）
-- The Macallan 12 Years Double Cask · 700 ml：S$144 → **S$160**（+11%）
+## 涨价（28）
+- Ernest Rapeneau CNY Limited Edition Fire Goat：S$50 → **S$88**（+76%）
+- Trimbach Riesling 2023：S$38 → **S$59**（+55%）
+- Ch Pichon Baron 2016：S$218 → **S$329**（+51%）
+- Chateau Grand Puy Lacoste Pauillac 2019：S$129 → **S$173**（+34%）
+- Lafite Rothschild 2011：S$1,110 → **S$1,488**（+34%）
+- Pavillon Rouge Du Ch. Margaux 2019：S$264 → **S$349**（+32%）
+- Bodegas Muga Prado Enea Gran Reserva：S$146 → **S$185**（+27%）
+- Margaux 2008：S$790 → **S$988**（+25%）
+- Bodegas Muga Flor De Muga Rose：S$58 → **S$69**（+19%）
+- Bodegas Muga Flor De Muga Blanco：S$77 → **S$91**（+18%）
+- Bodegas Muga Rioja Reserva：S$61 → **S$72**（+18%）
+- Bodegas Muga Torre Muga：S$147 → **S$173**（+18%）
+- Bodegas Muga Reserva Seleccion Especial：S$80 → **S$94**（+18%）
+- Bodegas Muga Rosado DOCa：S$40 → **S$47**（+18%）
+- Ch Haut Brion 2006：S$850 → **S$995**（+17%）
+- Cos d'Estournel 2017：S$258 → **S$299**（+16%）
+- Ch Mouton Rothschild 2010：S$1,299 → **S$1,498**（+15%）
+- Trotanoy - Pomerol 2014：S$349 → **S$399**（+14%）
+- Bodegas Muga Rioja Blanco DOCa：S$44 → **S$50**（+14%）
+- Yamazaki Single Malt Distiller's Reserve, · 700 ml：S$168 → **S$188**（+12%）
+- Leoville Barton 2016：S$238 → **S$266**（+12%）
+- Ch Petrus 2010：S$8,995 → **S$9,788**（+9%）
+- Ch Cheval Blanc 2014：S$945 → **S$998**（+6%）
+- Pol Roger Blanc de Blancs：S$208 → **S$216**（+4%）
+- De Bortoli Noble One Botrytis Semillon 2022 · 375 ml：S$67 → **S$69**（+3%）
+- Antinori SOLAIA 2008：S$548 → **S$558**（+2%）
+- Zeni Vigne Alte Lugana 2025：S$28 → **S$28**（+2%）
+- Zeni Vigne Alte Lugana 2025：S$28 → **S$28**（+2%）
 
-## 降价（13）
-- Trinity Hill Hawke's Bay Syrah 2022：S$58 → **S$23**（-60%）
-- Quinta Do Noval Fine White Port NV：S$54 → **S$22**（-60%）
-- Ch les Trois Croix 2020：S$80 → **S$40**（-50%）
-- Arzuaga Pago Mota 2024：S$48 → **S$24**（-50%）
-- Montes Outer Limits Sauvignon Blanc 2024：S$61 → **S$30**（-50%）
-- Quinta Do Noval Colheita Tawny Port 1995：S$282 → **S$141**（-50%）
-- De Bortoli the Estate Vineyard Pinot Noir 2024：S$65 → **S$39**（-40%）
-- Montes Alpha M 2014：S$175 → **S$105**（-40%）
-- Domaine Felettig Morey St Denis Vergy 2023：S$140 → **S$84**（-40%）
-- Chapoutier St Joseph le Clos Rouge 2016：S$274 → **S$164**（-40%）
-- Enzo Bartoli Barbera DASTI Superiore DOCG 2020：S$52 → **S$31**（-40%）
-- Marques de Caceres Reserva Red 2019：S$67 → **S$40**（-40%）
-- Louis Latour Pouilly Fuisse 2023：S$83 → **S$50**（-40%）
+## 降价（56）
+- De Bortoli Noble One Botrytis Semillon 2021 · 375 ml：S$69 → **S$40**（-42%）
+- Pivene Wine Cooler Bag：S$58 → **S$38**（-34%）
+- Inniskillin Sparkling Wine With Icewine Dosage 2018：S$119 → **S$81**（-32%）
+- Jackson Triggs Grand Reserve Entourage Blanc De Blanc 2017：S$88 → **S$62**（-30%）
+- Jackson Triggs Grand Reserve Entourage Blanc De Blanc 2017：S$88 → **S$62**（-30%）
+- Jackson Triggs Grand Reserve Entourage Blanc De Blanc 2017：S$88 → **S$62**（-30%）
+- Pavillon Rouge du Chateau Margaux 2010：S$450 → **S$328**（-27%）
+- Trimbach Riesling 2022：S$59 → **S$45**（-24%）
+- Armand Rousseau, Gevrey Chambertin Clos St Jacques 1er Cru 1999：S$4,905 → **S$3,924**（-20%）
+- Albert Bichot Gevrey Chambertin 2022：S$159 → **S$130**（-18%）
+- Maison Champy Gevrey-Chambertin Vieilles Vignes 2019：S$159 → **S$130**（-18%）
+- Domaine Camus Pere & Fils Latricieres Chambertin Grand Cru 2016：S$198 → **S$162**（-18%）
+- A. F. Gros Gevrey Chambertin 2015：S$248 → **S$203**（-18%）
+- Mark Haisma Gevrey Chambertin 2021：S$215 → **S$176**（-18%）
+- Domaine Hubert Lignier Gevrey Chambertin 1er Cru Aux Combottes 2011：S$392 → **S$321**（-18%）
+- Domaine Georges Lignier Gevrey Chambertin 1C Les Combotte 2018：S$188 → **S$154**（-18%）
+- Domaine Georges Lignier Gevrey Chambertin 1er Cru Les Combotte 2014：S$188 → **S$154**（-18%）
+- Jean-Marie Fourrier Gevrey Chambertin 1C Les Goulots 2017：S$498 → **S$408**（-18%）
+- Albert Bichot Echezeaux Grand Cru 2021：S$620 → **S$508**（-18%）
+- Louis Jadot Gevrey-Chambertin 1er Cru Clos Saint Jacques 2008：S$460 → **S$377**（-18%）
+- Domaine Trapet Pere et Fils Gevrey-Chambertin Ostrea 2017：S$183 → **S$150**（-18%）
+- Domaine Anne Gros Echezeaux Les Loachausses Grand Cru 2018：S$710 → **S$582**（-18%）
+- Domaine Faiveley Gevrey Chambertin 1er Cru "Les Cazetiers" 2012：S$222 → **S$182**（-18%）
+- Domaine Dupont-Tisserandot Gevrey-Chambertin 1er Cru Lavaux-St-Jacques 2014：S$228 → **S$187**（-18%）
+- Domaine Dupont-Tisserandot Gevrey-Chambertin 1er Cru Les Cazetiers 2013：S$228 → **S$187**（-18%）
+- Henri Rebourseau Gevrey Chambertin 2018：S$128 → **S$105**（-18%）
+- Domaine Jacques Cacheux Echezeaux Grand Cru 2020：S$463 → **S$380**（-18%）
+- Louis Jadot Echezeaux Grand Cru 2012：S$480 → **S$394**（-18%）
+- Domaine Forey Pere et Fils Echezeaux Grand Cru 2018：S$358 → **S$294**（-18%）
+- Domaine Camus Pere & Fils Gevrey Chambertin 2016：S$118 → **S$97**（-18%）
+- Domaine Hubert Lignier Gevrey-Chambertin Les Seuvrees 2014：S$163 → **S$134**（-18%）
+- Ca'Vittoria Appassimento Puglia 2024：S$40 → **S$33**（-18%）
+- Franck Bonville Champagne Blanc de Blancs Grand Cru NV：S$99 → **S$82**（-17%）
+- Vignoble des Cabottes Beaune Les Greves Vigne de l'Enfant Jesus Premier Cru 2023：S$267 → **S$225**（-16%）
+- El Enemigo Gran Gualtallary Cabernet Franc 2020：S$148 → **S$125**（-16%）
+- Louis Roederer Brut Vintage 2018：S$130 → **S$110**（-15%）
+- Robert Weil Kiedrich Grafenberg Riesling Auslese 375ml 2022 · 375 ml：S$105 → **S$89**（-15%）
+- Georges Lelektsoglou Chateauneuf du Pape Lieu dit PIGNAN 2020：S$250 → **S$213**（-15%）
+- Georges Lelektsoglou Chateauneuf du Pape Lieu dit PIGNAN 2021：S$250 → **S$213**（-15%）
+- Tommasi Ripasso Valpolicella Classico Superiore 2022：S$57 → **S$49**（-14%）
+- …另有 16 条，见 latest.json
 
-## 库存变动（37）
-- Original CASE: Domaine de Chevalier Rouge 2019*ETA:Feb：有货 → **售罄**
-- Chateau Angelus St-Emilion 2004：有货 → **售罄**
-- The Macallan Sherry Oak 18 Years Old · 700 ml：有货 → **售罄**
-- The Macallan Sherry Oak Single Malt Whisky 2025 Release 18Yrs · 700 ml：有货 → **售罄**
-- Calon Segur - Saint Estephe 2003：有货 → **售罄**
-- Pasqua Mai Dire Mai Amarone Della Valpolicella DOCG 2013：有货 → **售罄**
-- Domaine de Chevalier Blanc 2014：有货 → **售罄**
-- Marchesi Gresy Barbaresco Camp Gros Martinenga 2007：有货 → **售罄**
-- La Borderie, De Quoi Te Meles-tu Extra Brut NV：有货 → **售罄**
-- Domaine Felettig Morey St Denis Vergy 2023：有货 → **售罄**
-- Quinta Do Noval Port Vintage 2021：有货 → **售罄**
-- MASSON-BLONDELET Villa Paulus Sauvignon Blanc 2023：有货 → **售罄**
-- Lamole di Lamole Campolungo 2021：有货 → **售罄**
-- Louis Latour Pouilly Fuisse 2023：有货 → **售罄**
-- Poggio Al Casone Chianti Superiore, Tuscany 2022：有货 → **售罄**
-- Ruffino Prosecco Extra Dry：有货 → **售罄**
-- Mesa Primo Bianco Vermentino di Sardegna DOC 2024：有货 → **售罄**
-- Palmer - Margaux 2005：售罄 → **有货**
-- Trotanoy - Pomerol 2009：售罄 → **有货**
-- Trotanoy - Pomerol 2005：售罄 → **有货**
-- La Fleur Petrus - Pomerol 2009：售罄 → **有货**
-- Hosanna - Pomerol 2010：售罄 → **有货**
-- Pichon Longueville Comtesse de Lalande - Pauillac 2006：售罄 → **有货**
-- La Fleur de Bouard, Le Plus - Lalande de Pomerol 2016：售罄 → **有货**
-- La Fleur de Bouard, Le Plus - Lalande de Pomerol 2019：售罄 → **有货**
-- Terroir Al Limit les Tosses 2017：售罄 → **有货**
-- Grand Puy Ducasse - Pauillac 2021：售罄 → **有货**
-- La Fleur de Bouard, Sauvignon Blanc 2022：售罄 → **有货**
-- Matt Connell Rendition Central Otago Pinot Noir 2024：售罄 → **有货**
-- Matt Connell Rendition Central Otago Pinot Noir 2024：售罄 → **有货**
-- Caves D Esclans Whispering Angel Rose 2025：售罄 → **有货**
-- Caves D Esclans Whispering Angel Rose 2025：售罄 → **有货**
-- Marques De Vitoria Grand Reserva Rioja 2018：售罄 → **有货**
-- Marques De Vitoria Grand Reserva Rioja 2018：售罄 → **有货**
-- Ch les Trois Croix 2020：售罄 → **有货**
-- Albert Bichot Petit Chablis 2024：售罄 → **有货**
-- Albert Bichot Petit Chablis 2024：售罄 → **有货**
+## 库存变动（45）
+- Armand Rousseau, Chambertin Grand Cru 2016：有货 → **售罄**
+- Leflaive, Puligny Montrachet 1er Cru Les Combettes 2016：有货 → **售罄**
+- Domaine de L'Arlot Romanee-Saint-Vivant Grand Cru 2022：有货 → **售罄**
+- Domaine Anne Gros Echezeaux Les Loachausses Grand Cru 2018：有货 → **售罄**
+- Reserve de La Comtesse Pauillac 2006 · 1.5 L：有货 → **售罄**
+- Henri Giraud, Perpetual Reserve 1990-2021 NV：有货 → **售罄**
+- Bollinger Champagne PNAYC：有货 → **售罄**
+- Antinori Tignanello 2014：有货 → **售罄**
+- Joseph Pascal, Puligny Montrachet 1er Cru Hameau de Blagny 2024：有货 → **售罄**
+- Heitz Cellar Lot C-91 Cabernet Sauvignon 2016：有货 → **售罄**
+- Domaine Camus Pere & Fils Latricieres Chambertin Grand Cru 2016：有货 → **售罄**
+- Domaine Georges Lignier Gevrey Chambertin 1er Cru Les Combotte 2014：有货 → **售罄**
+- Kokuryu, Ryu Daiginjo NV · 720 ml：有货 → **售罄**
+- Marcoux, Chateauneuf du Pape 2020：有货 → **售罄**
+- Kokuryu, Kokuryu Daiginjo NV · 720 ml：有货 → **售罄**
+- Remoissenet Santenay 1er Cru Beaurepaire Blanc 2023：有货 → **售罄**
+- Yoichi Single Malt Whisky · 700 ml：有货 → **售罄**
+- Produttori Del Barbaresco Barbaresco Docg 2020：有货 → **售罄**
+- Billaud-Simon Chablis 1er Cru Les Vaillons 2024：有货 → **售罄**
+- Jean Xxii By Chateau Fargueirol Chateauneuf-du-Pape 2023：有货 → **售罄**
+- Artadi El Seque：有货 → **售罄**
+- Domaine Du Roc De Boutires Pouilly Fuisse 2023：有货 → **售罄**
+- Domaine Du Roc De Boutires Pouilly Fuisse 2023：有货 → **售罄**
+- Ryder Estate Chardonnay 2021：有货 → **售罄**
+- Berry Bros. & Rudd Extra Ordinary Claret by Chateau Villa Bel-Air 2020：有货 → **售罄**
+- Dog Point Marlborough Sauvignon Blanc 2022：有货 → **售罄**
+- Chateau Peyredon Lagravette Haut Medoc Cru Bourgeois, Bordeaux 2022：有货 → **售罄**
+- Lilian Ladouys - Saint Estephe 2020：有货 → **售罄**
+- Trimbach Riesling 2022：有货 → **售罄**
+- E. Guigal Cotes du Rhone Blanc 2024：有货 → **售罄**
+- Southern Right Sauvignon Blanc 2023：有货 → **售罄**
+- De Bortoli Noble One Botrytis Semillon 2021 · 375 ml：有货 → **售罄**
+- Marques De Vitoria Reserva Rioja 2021：有货 → **售罄**
+- Marques De Vitoria Reserva Rioja 2021：有货 → **售罄**
+- Monmousseau Cuvee Ciselee Cremant De Loire Brut：有货 → **售罄**
+- Monmousseau Cuvee Ciselee Cremant De Loire Brut：有货 → **售罄**
+- DON CAYETANO Classic Merlot 2025：有货 → **售罄**
+- Hewitson Private Cellar Shiraz Mclaren Vale 2000 1.5l · 1.5 L：有货 → **限量/询价**
+- The Macallan Sherry Oak Single Malt Whisky 2025 Release 18Yrs · 700 ml：售罄 → **有货**
+- D'Armailhac - Pauillac 2017：售罄 → **有货**
+- …另有 5 条，见 latest.json
 
-## 新增评分（1）
-- Laurent-Perrier Cuvee Rose NV：WS 92
+## 新增评分（0）
+- 无
 
-## 其他变动（16）
-- Chateau Gazin 2008：来源 Crystal+Winehours → Winehours
-- Gazin 2021：来源 Crystal+Grand Vin → Grand Vin
-- Katnook Founder's Block Shiraz 2021：来源 Crystal+Wines Online → Wines Online
-- Chateau Gazin 2017：来源 Crystal+Ponti → Ponti
-- Echo De Lynch Bages 2022：来源 Bottles & Bottles+Wine Culture → Wine Culture
-- Gazin - Pomerol 2016：来源 Cornerstone+Crystal+Pivene → Cornerstone+Pivene
-- Gazin 2022：来源 Crystal+Grand Vin+Wine Culture+Winehours → Grand Vin+Wine Culture+Winehours
-- Grand Puy Lacoste 2023：来源 Bottles & Bottles+Wine Culture → Wine Culture
-- Clerc Milon 2023 (Ex-Chateau)：来源 Bottles & Bottles+Cornerstone+Wine Culture → Cornerstone+Wine Culture
-- M Chapoutier Cotes du Rhone Belleruche Rouge 2024：来源 Bottles & Bottles+Wines Online → Wines Online
-- Ch Talbot 2022：来源 Bottles & Bottles+Crystal+Wine Culture → Crystal+Wine Culture
-- Tasca D'Almerita Regaleali Nero D'Avola 2022：来源 Wines Online → Crystal+Wines Online
-- M Chapoutier Cotes du Rhone Belleruche Blanc 2024：来源 Bottles & Bottles+Wines Online → Wines Online
-- Laurent Perrier Brut NV Champagne：来源 Cornerstone+Wines Wholesales+Wines Online → Cornerstone+Crystal+Wines Wholesales+Wines Online
-- Laurent-Perrier Cuvee Rose NV：来源 Crystal → Crystal+Wines Wholesales+Wines Online
-- De Bortoli Noble One Botrytis Semillon 2021 · 375 ml：来源 Wines Online → Crystal+Wines Online
+## 其他变动（26）
+- Ch Cheval Blanc 2014：来源 Crystal → 1855+Crystal
+- Ch Haut Brion 2006：来源 Vinum+Winehours → 1855+Vinum+Winehours
+- Ch Lafite Rothschild 1995：来源 1855+Crystal+Vinum+Wine Culture → 1855+Crystal+Wine Culture
+- Ch Mouton Rothschild 2010：来源 Crystal → 1855+Crystal
+- Ch Petrus 2010：来源 Crystal → 1855+Crystal
+- Ch Pichon Baron 1995：来源 1855+Vinum+Wine Culture → 1855+Vinum
+- Ch Pichon Baron 2016：来源 Vinum → 1855+Vinum
+- Ch Pontet Canet 2014：来源 Crystal+Ponti+Vinum → 1855+Crystal+Ponti+Vinum
+- Cos d'Estournel 2017：来源 Angra+Grand Vin+Vinum → 1855+Angra+Grand Vin+Vinum
+- Lafite Rothschild 2011：来源 Crystal+Grand Vin → 1855+Crystal+Grand Vin
+- Leoville Barton 2016：来源 Grand Vin+Winehours → 1855+Grand Vin+Winehours
+- Margaux 2008：来源 Grand Vin+Vinum+Winehours → 1855+Grand Vin+Vinum+Winehours
+- Pavillon Rouge Du Ch. Margaux 2019：来源 Cornerstone → 1855+Cornerstone
+- Trotanoy - Pomerol 2014：来源 Grand Vin+Pivene+Vinum → 1855+Grand Vin+Pivene+Vinum
+- Massolino Barolo Parafada DOCG 2019：来源 Wine Culture+Wines Online → Wines Online
+- Antinori SOLAIA 2008：来源 Cornerstone+Ponti → 1855+Cornerstone+Ponti
+- Tenuta San Guido, Le Difese 2022：来源 Pivene → Angra+Pivene
+- Masi Costasera Amarone della Valpolicella Classico 2021：来源 1855+Angra+Bottles & Bottles → 1855+Angra
+- Tommasi Ripasso Valpolicella Classico Superiore 2022：来源 Bottles & Bottles+Pivene+Wines Online → Bottles & Bottles+Wines Online
+- Trimbach Riesling 2022：来源 1855+Wines Online → 1855
+- Trimbach Riesling 2023：来源 1855 → 1855+Wines Online
+- E Guigal Cotes du Rhone Blanc 2025：来源 Grand Vin+Wines Online → Wines Online
+- E. Guigal Cotes du Rhone Blanc 2024：来源 Grand Vin+Wines Online → Grand Vin
+- Zenato Lugana DOC San Benedetto 2024：来源 Wines Online → Crystal+Wines Online
+- De Bortoli Noble One Botrytis Semillon 2021 · 375 ml：来源 Crystal+Wines Online → Crystal
+- De Bortoli Noble One Botrytis Semillon 2022 · 375 ml：来源 Crystal → Crystal+Wines Online
 
 ## 中文名
-- 词典外、暂用规则翻译的酒名：491 个（见 data/zh_missing.json）
+- 词典外、暂用规则翻译的酒名：525 个（见 data/zh_missing.json）
 
 ## 图片
-- 图库共 13,676 张，其中已去除评分标 904 张
+- 图库共 13,704 张，其中已去除评分标 904 张
 
-来源数量：Pivene 1,199→1,200，Crystal 1,262→1,268，Cornerstone 1,726→1,726，Grand Vin 1,674→1,674，Vinum 1,825→1,825，Wine Culture 2,017→2,016，1855 1,471→1,470，Angra 912→912，Wine Connection 364→364，Straits Wine 206→208，Wines Online 1,519→1,519，Wines Wholesales 2,423→2,423，Ponti 1,199→1,199，Winehours 1,354→1,354，Bottles & Bottles 1,038→1,009
+来源数量：Pivene 1,200→1,193，Crystal 1,268→1,284，Cornerstone 1,726→1,707，Grand Vin 1,674→1,675，Vinum 1,825→1,824，Wine Culture 2,016→2,003，1855 1,470→1,492，Angra 912→911，Wine Connection 364→364，Straits Wine 208→209，Wines Online 1,519→1,518，Wines Wholesales 2,423→2,423，Ponti 1,199→1,199，Winehours 1,354→1,354，Bottles & Bottles 1,009→1,020
