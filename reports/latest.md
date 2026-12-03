@@ -1,246 +1,316 @@
-# DADA WINES 每日更新报告 — 2026-12-03
-更新时间 2026-12-03 00:07 (新加坡时间)
+# DADA WINES 每日更新报告 — 2026-12-04
+更新时间 2026-12-04 04:38 (新加坡时间)
 
 ## 概览
-- 产品总数：18,593 → **18,191**（-402）
-- 新上架 18，下架 421，涨价 17，降价 55，库存变动 53，新增评分 1
-- 目前售罄 2243，限量/询价 722，有货 15226
+- 产品总数：18,191 → **18,496**（+305）
+- 新上架 518，下架 215，涨价 84，降价 24，库存变动 103，新增评分 47
+- 目前售罄 2182，限量/询价 956，有货 15358
 
 ## 来源站抓取状态
-- Pivene：✅ 成功，1,192 条（上次 1,193）
-- Crystal Wines：✅ 成功，1,290 条（上次 1,289）
-- Cornerstone：✅ 成功，1,168 条（上次 1,721）
-- Grand Vin：✅ 成功，1,675 条（上次 1,676）
-- Vinum：✅ 成功，1,824 条（上次 1,824）
-- Wine Culture：✅ 成功，2,002 条（上次 2,003）
-- 1855 The Bottle Shop：✅ 成功，1,716 条（上次 1,719）
-- Angra：✅ 成功，937 条（上次 937）
+- Pivene：✅ 成功，1,203 条（上次 1,192）
+- Crystal Wines：✅ 成功，1,172 条（上次 1,290）
+- Cornerstone：✅ 成功，1,719 条（上次 1,168）
+- Grand Vin：✅ 成功，1,675 条（上次 1,675）
+- Vinum：✅ 成功，1,823 条（上次 1,824）
+- Wine Culture：✅ 成功，2,002 条（上次 2,002）
+- 1855 The Bottle Shop：✅ 成功，1,716 条（上次 1,716）
+- Angra：✅ 成功，938 条（上次 937）
 - Wine Connection：✅ 成功，496 条（上次 496）
 - Straits Wine：✅ 成功，218 条（上次 218）
 - Wines Online：✅ 成功，1,764 条（上次 1,764）
-- Wines Wholesales：✅ 成功，2,835 条（上次 2,833）
+- Wines Wholesales：✅ 成功，2,835 条（上次 2,835）
 - Ponti：✅ 成功，1,200 条（上次 1,200）
 - Winehours：✅ 成功，1,903 条（上次 1,903）
-- Bottles & Bottles：✅ 成功，1,051 条（上次 1,048）
+- Bottles & Bottles：✅ 成功，1,049 条（上次 1,051）
 
-## 新上架（18）
-- Clos du Marquis - Saint Julien 2012 (OWC of 12 bottles) — S$1,176 · 售罄 · Pivene
-- Dominus 1500ml 2023 · 1.5 L — S$780 · 有货 · Grand Vin
-- Latour 2014 — S$725 · 有货 · Grand Vin
-- Ornellaia Bianco 2023 — S$328 · 售罄 · Grand Vin
-- Les Forts de Latour 2014 — S$262 · 有货 · Grand Vin
-- Laurent Perrier Grand Siecle Iteration NO.27 — S$262 · 有货 · Crystal
-- D'Yquem 375ml 2023 · 375 ml — S$245 · 售罄 · Grand Vin
-- Carpineto Chianti Classico DOCG Magnum 1.5L · 1.5 L — S$110 · 有货 · Wines Wholesales
-- Anthonij Rupert Cabernet Franc 2021 — S$65 · 有货 · Bottles & Bottles
-- Anthonij Rupert Cabernet Franc 2021 — S$65 · 有货 · Bottles & Bottles
-- Flechas De Los Andes Gran Corte 2021 — S$64 · 有货 · Bottles & Bottles
-- Flechas De Los Andes Gran Corte 2021 — S$64 · 有货 · Bottles & Bottles
-- Carpineto Chianti Classico DOCG — S$53 · 有货 · Wines Wholesales
-- Faiveley Bourgogne Chardonnay 2023 — S$53 · 有货 · Grand Vin
-- Flechas De Los Andes Gran Cabernet Franc 2022 — S$43 · 有货 · Bottles & Bottles
-- Flechas De Los Andes Gran Cabernet Franc 2022 — S$43 · 有货 · Bottles & Bottles
-- Flechas De Los Andes Gran Malbec 2022 — S$43 · 有货 · Bottles & Bottles
-- Louis Roederer Champagne Tulip Flutes (30cl) (Pack of 6) · 300 ml — S$40 · 有货 · Grand Vin
+## 新上架（518）
+- Mouton Rothschild 2000 5.0l · 5 L — S$54,923 · 限量/询价 · Cornerstone
+- DRC Romanee Conti 1995 — S$51,770 · 限量/询价 · Cornerstone
+- Domaine de la Romanee Conti Romanee Conti Grand Cru 1970 — S$49,202 · 限量/询价 · Cornerstone
+- Domaine de la Romanee Conti Romanee Conti Grand Cru 2014 — S$44,288 · 限量/询价 · Cornerstone
+- Duclot Bordeaux Set of 12 Bots 1993 — S$30,847 · 限量/询价 · Cornerstone
+- Duclot Bordeaux Set of 9 Bots 2010 — S$27,788 · 限量/询价 · Cornerstone
+- Duclot Bordeaux Set of 9 Bots 2009 — S$26,887 · 有货 · Cornerstone
+- Duclot Bordeaux Set of 9 Bots 2005 — S$25,086 · 有货 · Cornerstone
+- DRC La Tache Grand Cru 1999 — S$22,790 · 限量/询价 · Cornerstone
+- Duclot Bordeaux Set of 9 Bots 2007 — S$18,452 · 有货 · Cornerstone
+- Latour 1971 5.0L · 5 L — S$18,017 · 限量/询价 · Cornerstone
+- Duclot Bordeaux Set of 9 Bots 2008 — S$17,858 · 有货 · Cornerstone
+- Duclot Bordeaux Set of 9 Bots 2006 — S$17,557 · 有货 · Cornerstone
+- Duclot Bordeaux Set of 7 Bots 2012 — S$17,365 · 限量/询价 · Cornerstone
+- Duclot Bordeaux Set of 9 Bots 2004 — S$16,998 · 限量/询价 · Cornerstone
+- Duclot Bordeaux Set of 9 Bots 2011 — S$16,350 · 限量/询价 · Cornerstone
+- Duclot Bordeaux Set of 8 Bots 2013 — S$15,635 · 限量/询价 · Cornerstone
+- Mouton Rothschild 2000 1.5l · 1.5 L — S$14,575 · 限量/询价 · Cornerstone
+- Leroy Vosne Romanee Les Beaux Monts 1995 — S$14,392 · 限量/询价 · Cornerstone
+- Domaine de la Romanee Conti LA TACHE Grand Cru 2013 — S$13,337 · 限量/询价 · Cornerstone
+- Domaine Henri Boillot Corton Charlemagne 2004 6.0l · 6 L — S$13,120 · 限量/询价 · Cornerstone
+- Domaine de la Romanee Conti La Tache Grand Cru Monopole 2004 — S$11,603 · 限量/询价 · Cornerstone
+- Lafite Rothschild 2011 6.0L · 6 L — S$10,510 · 限量/询价 · Cornerstone
+- Petrus 1989 — S$10,313 · 限量/询价 · Cornerstone
+- Petrus 1982 — S$9,926 · 限量/询价 · Cornerstone
+- Lafite Rothschild 2005 6.0l · 6 L — S$9,760 · 限量/询价 · Cornerstone
+- Domaine de la Romanee Conti RICHEBOURG Grand Cru 2014 — S$9,439 · 限量/询价 · Cornerstone
+- DRC Grands Echezeaux 1988 — S$9,102 · 限量/询价 · Cornerstone
+- DRC Vosne Romanee Duvault Blochet 1er Cru 1999 — S$8,704 · 限量/询价 · Cornerstone
+- Domaine de la Romanee Conti Echezeaux Grand Cru 2008 — S$8,097 · 限量/询价 · Cornerstone
+- Domaine de la Romanee Conti GRANDS ECHEZEAUX Grand Cru 1999 — S$8,097 · 限量/询价 · Cornerstone
+- La Mission Haut Brion 2003 6.0l · 6 L — S$8,030 · 限量/询价 · Cornerstone
+- Domaine de la Romanee Conti ECHEZEAUX Grand Cru 2009 — S$7,223 · 限量/询价 · Cornerstone
+- Leroy Ruchottes Chambertin 1985 — S$6,968 · 限量/询价 · Cornerstone
+- Petrus 2015 — S$6,830 · 限量/询价 · Cornerstone
+- Petrus 1985 — S$5,694 · 限量/询价 · Cornerstone
+- Lafite Rothschild 1956 — S$5,311 · 限量/询价 · Cornerstone
+- Domaine de la Romanee Conti Romanee SAINT VIVANT Grand Cru 2020 — S$4,987 · 限量/询价 · Cornerstone
+- Emmanuel Rouget Vosne Romanee Clos Parentoux 1ER Cru 2018 — S$4,658 · 有货 · Crystal
+- Petrus 1972 0.73l · 730 ml — S$4,576 · 限量/询价 · Cornerstone
+- …另有 478 条，见 latest.json
 
-## 下架（421）
-- Mouton Rothschild 2000 5.0l · 5 L — 原价 S$54,923 · Cornerstone
-- DRC Romanee Conti 1995 — 原价 S$51,770 · Cornerstone
-- Domaine de la Romanee Conti Romanee Conti Grand Cru 1970 — 原价 S$49,202 · Cornerstone
-- Domaine de la Romanee Conti Romanee Conti Grand Cru 2014 — 原价 S$44,288 · Cornerstone
-- Duclot Bordeaux Set of 12 Bots 1993 — 原价 S$30,847 · Cornerstone
-- Duclot Bordeaux Set of 9 Bots 2010 — 原价 S$27,788 · Cornerstone
-- Duclot Bordeaux Set of 9 Bots 2009 — 原价 S$26,887 · Cornerstone
-- Duclot Bordeaux Set of 9 Bots 2005 — 原价 S$25,086 · Cornerstone
-- DRC La Tache Grand Cru 1999 — 原价 S$22,790 · Cornerstone
-- Duclot Bordeaux Set of 9 Bots 2007 — 原价 S$18,452 · Cornerstone
-- Latour 1971 5.0L · 5 L — 原价 S$18,017 · Cornerstone
-- Duclot Bordeaux Set of 9 Bots 2008 — 原价 S$17,858 · Cornerstone
-- Duclot Bordeaux Set of 9 Bots 2006 — 原价 S$17,557 · Cornerstone
-- Duclot Bordeaux Set of 7 Bots 2012 — 原价 S$17,365 · Cornerstone
-- Duclot Bordeaux Set of 9 Bots 2004 — 原价 S$16,998 · Cornerstone
-- Duclot Bordeaux Set of 9 Bots 2011 — 原价 S$16,350 · Cornerstone
-- Duclot Bordeaux Set of 8 Bots 2013 — 原价 S$15,635 · Cornerstone
-- Mouton Rothschild 2000 1.5l · 1.5 L — 原价 S$14,575 · Cornerstone
-- Leroy Vosne Romanee Les Beaux Monts 1995 — 原价 S$14,392 · Cornerstone
-- Domaine de la Romanee Conti LA TACHE Grand Cru 2013 — 原价 S$13,337 · Cornerstone
-- Domaine Henri Boillot Corton Charlemagne 2004 6.0l · 6 L — 原价 S$13,120 · Cornerstone
-- Domaine de la Romanee Conti La Tache Grand Cru Monopole 2004 — 原价 S$11,603 · Cornerstone
-- Lafite Rothschild 2011 6.0L · 6 L — 原价 S$10,510 · Cornerstone
-- Petrus 1989 — 原价 S$10,313 · Cornerstone
-- Petrus 1982 — 原价 S$9,926 · Cornerstone
-- Lafite Rothschild 2005 6.0l · 6 L — 原价 S$9,760 · Cornerstone
-- Domaine de la Romanee Conti RICHEBOURG Grand Cru 2014 — 原价 S$9,439 · Cornerstone
-- DRC Grands Echezeaux 1988 — 原价 S$9,102 · Cornerstone
-- DRC Vosne Romanee Duvault Blochet 1er Cru 1999 — 原价 S$8,704 · Cornerstone
-- Domaine de la Romanee Conti Echezeaux Grand Cru 2008 — 原价 S$8,097 · Cornerstone
-- Domaine de la Romanee Conti GRANDS ECHEZEAUX Grand Cru 1999 — 原价 S$8,097 · Cornerstone
-- La Mission Haut Brion 2003 6.0l · 6 L — 原价 S$8,030 · Cornerstone
-- Domaine de la Romanee Conti ECHEZEAUX Grand Cru 2009 — 原价 S$7,223 · Cornerstone
-- Leroy Ruchottes Chambertin 1985 — 原价 S$6,968 · Cornerstone
-- Petrus 2015 — 原价 S$6,830 · Cornerstone
-- Petrus 1985 — 原价 S$5,694 · Cornerstone
-- Lafite Rothschild 1956 — 原价 S$5,311 · Cornerstone
-- Domaine de la Romanee Conti Romanee SAINT VIVANT Grand Cru 2020 — 原价 S$4,987 · Cornerstone
-- Petrus 1972 0.73l · 730 ml — 原价 S$4,576 · Cornerstone
-- Leroy Meursault Les Charmes 1er Cru 1999 — 原价 S$3,848 · Cornerstone
-- …另有 381 条，见 latest.json
+## 下架（215）
+- D'Auvenay, Batard Montrachet Grand Cru 2015 — 原价 S$21,800 · Vinum
+- Ch Petrus 2011 — 原价 S$5,598 · Crystal
+- Ch Petrus 2013 — 原价 S$5,598 · Crystal
+- Ch Leoville Lascases 1989 Collector Case — 原价 S$4,866 · Crystal
+- Emmanuel Rouget Vosne Romanee Parentoux 1ER Cru 2018 — 原价 S$4,658 · Crystal
+- Emmanuel Rouget Vosne Romanee Parentoux 1ER Cru 2017 — 原价 S$4,128 · Crystal
+- Case of 3 Ch Pichon Lalande Magnum (1 Each 1995/1996/2000) · 3 ml — 原价 S$4,050 · Crystal
+- Case of 6 Sine Qua Non 11 Confessions 2021 — 原价 S$3,230 · Crystal
+- Chapoutier Single Vineyard Red White 2009 Cs of 6 — 原价 S$2,510 · Crystal
+- Original CASE: Ch Beychevelle 2017*ETA:Feb — 原价 S$1,944 · Crystal
+- Original CASE: Ch Canon la Gaffeliere 2016*ETA:Feb — 原价 S$1,872 · Crystal
+- Chapoutier Rhone Journey 1999 Case of 6 — 原价 S$1,650 · Crystal
+- Ramonet Corton Charlemagne Grand Cru 2021 — 原价 S$1,600 · Crystal
+- Jacques Prieur Musigny Grand Cru 2023 — 原价 S$1,590 · Crystal
+- Ch Haut Brion Blanc 2014 — 原价 S$1,548 · Crystal
+- Screaming Eagle the Flight 2015 — 原价 S$1,499 · Crystal
+- Original CASE: Ch la Gaffeliere 2014*ETA:Feb — 原价 S$1,332 · Crystal
+- Original CASE: Domaine de Chevalier Rouge 2019*ETA:Feb — 原价 S$1,332 · Crystal
+- Original CASE: Ch Branaire Ducru 2015*ETA:Feb — 原价 S$1,260 · Crystal
+- Louis Latour Montrachet Grand Cru 2021 — 原价 S$1,185 · Crystal
+- Original CASE: Clos du Marquis 2012*ETA:Feb — 原价 S$1,152 · Crystal
+- Ch Lafite Rothschild 2002 — 原价 S$1,125 · Crystal
+- Ch Leoville Lascases 1981 · 1.5 L — 原价 S$1,099 · Crystal
+- Jacques Prieur Chevalier Montrachet Grand Cru 2023 — 原价 S$1,099 · Crystal
+- Jacques Prieur Echezeaux Grand Cru 2023 — 原价 S$1,056 · Crystal
+- JJ Confuron Romanee St Vivant 2014 — 原价 S$1,055 · Crystal
+- Sine Qua Non Syrah In Flagrante 2000*ETA:end Nov — 原价 S$1,050 · Crystal
+- Ch Leoville Lascases 1982 Wax Capsule — 原价 S$1,039 · Crystal
+- Jacques Prieur Chambertin Grand Cru 2023 — 原价 S$1,023 · Crystal
+- Original CASE: Ch la Tour Figeac 2019*ETA:Feb — 原价 S$924 · Crystal
+- Penfolds Grange Bin 95 2019 Year of Dragon — 原价 S$888 · Crystal
+- Original CASE: Ch Bellefont Belcier 2018*ETA:Feb — 原价 S$876 · Crystal
+- Ch Leoville Lascases 1990 Wax Capsule — 原价 S$862 · Crystal
+- Vega Sicilia Unico 2000 — 原价 S$859 · Cornerstone
+- Original CASE: Ch Clos de L'Oratoire 2018*ETA:Feb — 原价 S$852 · Crystal
+- Laurent Perrier Grand Siecle Iteration (24) — 原价 S$847 · Crystal
+- Original CASE: Ch Carbonnieux Blanc 2018*ETA:Feb — 原价 S$828 · Crystal
+- Original CASE: Ch Cos Labory 2018*ETA:Feb — 原价 S$792 · Crystal
+- Louis Latour Mazis Chambertin Grand Cru 2016 — 原价 S$750 · Crystal
+- Original CASE: Ch la Confession 2016*ETA:Feb — 原价 S$744 · Crystal
+- …另有 175 条，见 latest.json
 
-## 涨价（17）
-- Domaine Les Champs de l'Abbaye Rully Les Cailloux 2021：S$48 → **S$88**（+83%）
-- Louis Latour Bourgogne Pinot Noir 2022：S$56 → **S$72**（+29%）
-- Two Hands Heartbreak Hill Shiraz 2014：S$138 → **S$158**（+14%）
-- Philipponnat Grand Blanc Extra Brut 2014：S$179 → **S$199**（+11%）
-- Poliziano Le Stanze IGT 2018：S$99 → **S$109**（+10%）
-- Clos du Marquis - Saint Julien 2012：S$105 → **S$115**（+10%）
-- Sociando Mallet 2012：S$85 → **S$93**（+9%）
-- Opus One 2022：S$2,780 → **S$3,041**（+9%）
-- Opus One 2023：S$2,780 → **S$3,041**（+9%）
-- Vega Sicilia Macan Clasico 2020：S$109 → **S$119**（+9%）
-- Berry Bros. & Rudd Extra Ordinary White by Chateau Villa Bel-Air 2020：S$49 → **S$52**（+6%）
-- Southern Right Pinotage 2022：S$52 → **S$55**（+6%）
-- Penfolds Bin 28 Kalimna Shiraz 2023：S$72 → **S$75**（+4%）
-- Ulysses 2023：S$194 → **S$200**（+3%）
-- Vietti Barolo Lazzarito 2019：S$328 → **S$338**（+3%）
-- Chateau Clarke Le Merle Blanc by Rothschild 2022：S$68 → **S$70**（+3%）
-- Mouton Rothschild 2016：S$1,450 → **S$1,480**（+2%）
+## 涨价（84）
+- Quinta Do Noval Port Vintage 2021：S$70 → **S$176**（+150%）
+- Ch les Trois Croix 2020：S$40 → **S$80**（+100%）
+- Krug Grande Cuvee NV Champagne (174 Edition)：S$300 → **S$466**（+55%）
+- Haut Brion 1993：S$654 → **S$983**（+50%）
+- Pedesclaux Pauillac 2016：S$68 → **S$100**（+47%）
+- Ch Pavie 2005：S$545 → **S$800**（+47%）
+- Puyblanquet 2020：S$55 → **S$80**（+45%）
+- Pavillon Rouge Du Ch. Margaux 2018：S$254 → **S$368**（+45%）
+- Le Petit Mouton 2013：S$370 → **S$527**（+42%）
+- Les Forts de Latour 2014：S$262 → **S$372**（+42%）
+- Le Petit Mouton 2014：S$380 → **S$538**（+42%）
+- Domaine de la Romanee Conti Echezeaux Grand Cru 2015：S$5,500 → **S$7,765**（+41%）
+- Le Petit Mouton 2008：S$478 → **S$652**（+36%）
+- Le Petit Cheval Blanc 2020：S$200 → **S$271**（+36%）
+- Domaine de la Romanee Conti La Tache Grand Cru 2015：S$11,500 → **S$15,180**（+32%）
+- Wayfarer Pinot Noir The Estate, Magnum 1.5L 2012 · 1.5 L：S$349 → **S$460**（+32%）
+- Mouton Rothschild 2009：S$1,225 → **S$1,590**（+30%）
+- Pavillon Rouge Du Ch. Margaux 2017：S$280 → **S$358**（+28%）
+- Clos du Marquis - Saint Julien 2014：S$82 → **S$104**（+27%）
+- Le Petit Mouton 2023 (Ex-Chateau)：S$272 → **S$341**（+25%）
+- Latour 2016：S$1,065 → **S$1,325**（+24%）
+- Mouton Rothschild 2020：S$758 → **S$938**（+24%）
+- La Mission Haut Brion 2010：S$768 → **S$948**（+23%）
+- Ch Leoville Poyferre 2009：S$326 → **S$398**（+22%）
+- Leoville Las Cases 2022：S$420 → **S$507**（+21%）
+- La Conseillante 2020：S$355 → **S$424**（+19%）
+- Ch la Mission Haut Brion 2018：S$525 → **S$618**（+18%）
+- Ch Haut Brion 2018 · 1.5 L：S$1,860 → **S$2,188**（+18%）
+- Ch Haut Brion 1994：S$718 → **S$845**（+18%）
+- Ch Haut Brion 2002：S$718 → **S$845**（+18%）
+- Ch Haut Brion 2013：S$667 → **S$785**（+18%）
+- Ch Haut Brion 2017 · 1.5 L：S$1,432 → **S$1,685**（+18%）
+- Ch Haut Brion 2023：S$574 → **S$675**（+18%）
+- Ch la Mission Haut Brion 2021：S$412 → **S$485**（+18%）
+- Clarence de Haut Brion 2021：S$221 → **S$260**（+18%）
+- Clarence de Haut Brion 2023：S$191 → **S$225**（+18%）
+- La Chapelle de la Mission Haut Brion 2017：S$136 → **S$160**（+18%）
+- La Chapelle de la Mission Haut Brion 2021：S$119 → **S$140**（+18%）
+- La Chapelle de la Mission Haut Brion 2022：S$140 → **S$165**（+18%）
+- La Chapelle de la Mission Haut Brion 2023：S$102 → **S$120**（+18%）
+- …另有 44 条，见 latest.json
 
-## 降价（55）
-- Krug Grande Cuvee Brut：S$466 → **S$300**（-36%）
-- Ch Haut Brion 1993：S$983 → **S$654**（-33%）
-- Pavillon Rouge 2018：S$368 → **S$254**（-31%）
-- Le Petit Mouton 2013：S$527 → **S$370**（-30%）
-- Le Petit Mouton 2014：S$538 → **S$380**（-29%）
-- Domaine de la Romanee Conti Echezeaux Grand Cru 2015：S$7,765 → **S$5,500**（-29%）
-- Le Petit Mouton 2008：S$652 → **S$478**（-27%）
-- Le Petit Cheval Blanc 2020：S$271 → **S$200**（-26%）
-- Domaine de la Romanee Conti La Tache Grand Cru 2015：S$15,180 → **S$11,500**（-24%）
-- Ch Mouton Rothschild 2009：S$1,590 → **S$1,225**（-23%）
-- Pavillon Rouge 2017：S$358 → **S$280**（-22%）
-- Le Petit Mouton 2023：S$341 → **S$272**（-20%）
-- Latour 2016：S$1,325 → **S$1,065**（-20%）
-- Mouton Rothschild 2020：S$938 → **S$758**（-19%）
-- La Mission Haut Brion 2010：S$948 → **S$768**（-19%）
-- Les Ormes de Pez 2020：S$85 → **S$70**（-18%）
-- Dominio de Pingus, Pingus 2021：S$1,581 → **S$1,308**（-17%）
-- Leoville Las Cases 2022：S$507 → **S$420**（-17%）
-- Ch la Conseillante 2020：S$424 → **S$355**（-16%）
-- Dominio de Pingus, PSI 2021：S$77 → **S$65**（-16%）
-- Dominio de Pingus, Flor de Pingus 2021：S$175 → **S$148**（-15%）
-- Ch la Fleur Cardinale 2020：S$98 → **S$85**（-13%）
-- Latour 2017：S$1,129 → **S$998**（-12%）
-- Ch Margaux 1994：S$1,076 → **S$955**（-11%）
-- Ch Leoville Barton 2021：S$151 → **S$136**（-10%）
-- La Rioja Alta Vina Ardanza Reserva 2020：S$98 → **S$89**（-9%）
-- Les Pagodes de Cos 2017：S$88 → **S$80**（-9%）
-- Duhart Milon 2021：S$134 → **S$122**（-9%）
-- Chateau Lafite Rothschild 2012：S$1,232 → **S$1,125**（-9%）
-- Chateau La Tour Carnet 2010：S$103 → **S$96**（-7%）
-- Dom Perignon 2013：S$304 → **S$283**（-7%）
-- Duhart Milon 2022：S$155 → **S$145**（-6%）
-- Pavillon Rouge du Chateau Margaux 2014：S$264 → **S$248**（-6%）
-- Pavillon Rouge 2016：S$285 → **S$270**（-5%）
-- Chateau Grand-Mayne St-Emilion 2016：S$118 → **S$112**（-5%）
-- Glenfiddich Single Malt Whisky Grand Yozakura 29Yrs · 700 ml：S$3,780 → **S$3,588**（-5%）
-- Muga Rioja Reserva 2022：S$79 → **S$75**（-5%）
-- Domaine de L'Arlot Clos des Forets Saint-Georges Premier Cru 2022：S$219 → **S$208**（-5%）
-- Dom Perignon Rose 2005：S$806 → **S$766**（-5%）
-- Bouchard Pere & Fils Beaune Greves Vigne de L'Enfant Jesus Premier Cru 2017：S$303 → **S$288**（-5%）
-- …另有 15 条，见 latest.json
+## 降价（24）
+- Juyondai, Ginsen Daiginjo NV · 720 ml：S$380 → **S$238**（-37%）
+- Henri Giraud, MV Ay Grand Cru MV20：S$338 → **S$236**（-30%）
+- Henri Giraud, Argonne Ay Grand Cru (Gift Box) 2018：S$900 → **S$630**（-30%）
+- Juyondai, Shichidare Nijikkan Junmai Daiginjo NV · 720 ml：S$1,050 → **S$742**（-29%）
+- Pichon Comtesse Reserve 375ml 2018 · 375 ml：S$60 → **S$45**（-25%）
+- Juyondai, Morohaku Gokujo Junmai Daiginjo NV · 720 ml：S$500 → **S$382**（-24%）
+- Clarendelle Rouge By Haut Brion 2018：S$58 → **S$49**（-16%）
+- Ch Pontet Canet 2009：S$375 → **S$327**（-13%）
+- Chateau de Fieuzal 2022：S$95 → **S$83**（-13%）
+- Domaine De Chevalier Blanc 2023：S$190 → **S$166**（-13%）
+- Laurent Perrier Ultra Brut NV：S$144 → **S$130**（-10%）
+- Laurent Perrier Brut Vintage 2018：S$155 → **S$140**（-10%）
+- Calon Segur 2022：S$245 → **S$222**（-9%）
+- D'Yquem 375ml 2021 · 375 ml：S$275 → **S$250**（-9%）
+- D'Yquem 2023：S$538 → **S$495**（-8%）
+- Lawson's Dry Hills Reserve Pinot Noir 2021：S$64 → **S$59**（-8%）
+- Veuve Clicquot Brut 75cl：S$78 → **S$72**（-8%）
+- Vieux Chateau Certan 2023：S$378 → **S$356**（-6%）
+- Henri Giraud, Perpetual Reserve 1990-2021 NV：S$273 → **S$260**（-5%）
+- Pichon Comtesse Reserve 2023：S$95 → **S$92**（-3%）
+- Figeac 2023：S$298 → **S$292**（-2%）
+- Ch Petrus 2012：S$5,998 → **S$5,900**（-2%）
+- Penfolds St Henri Shiraz 2022：S$140 → **S$138**（-1%）
+- Chateau Branaire Ducru 2012：S$130 → **S$129**（-1%）
 
-## 库存变动（53）
-- Pol Roger, Sir Winston Churchill 1998：有货 → **售罄**
-- Mouton Rothschild 2019：限量/询价 → **售罄**
-- Chateau Montelena Estate Cabernet Sauvignon 2017 (1500ml) · 1.5 L：有货 → **售罄**
-- Leflaive, Puligny Montrachet 2019：有货 → **售罄**
-- Chateau Pavie 2012：有货 → **售罄**
-- Le Petit Mouton 2013：限量/询价 → **售罄**
-- Figeac - Saint Emilion 2017：限量/询价 → **售罄**
-- Pichon Longueville Comtesse de Lalande - Pauillac 2006：有货 → **售罄**
-- Chateau Pichon Longueville Comtesse de Lalande Pauillac 2017：限量/询价 → **售罄**
-- Domaine William Fevre Chablis Les Clos Grand Cru 2022：有货 → **售罄**
-- Domaine Thibault Liger-Belair Gevrey-Chambertin En Creot 2020：有货 → **售罄**
-- Louis Roederer Brut Vintage (Graphic Gift Box) 2016：有货 → **售罄**
-- Berthelemot, Puligny Montrachet 2024：有货 → **售罄**
-- Champagne J.M. Labruyere Grand Cru Paradoxe Blanc de Noir：有货 → **售罄**
-- Champagne J.M. Labruyere Grand Cru Page Blanche Blanc de Blanc：有货 → **售罄**
-- Chateau Malartic Lagraviere Pessac-Leognan 2018：限量/询价 → **售罄**
-- Champagne J.M. Labruyere Grand Cru Anthologie Rose：有货 → **售罄**
-- Bouchard Pere & Fils Savigny-Les-Beaune Les Lavieres Premier Cru 2021：有货 → **售罄**
-- Chateau Ormes de Pez St-Estephe 2012：有货 → **售罄**
-- Chateau La Tour Carnet 2010：有货 → **售罄**
-- La Parde de Haut Bailly Pessac-Leognan 2016：限量/询价 → **售罄**
-- Chateau d'Issan Margaux 2023：有货 → **售罄**
-- La Croix Ducru Beaucaillou Saint Julien 2022：有货 → **售罄**
-- La Croix Ducru Beaucaillou Saint Julien 2022：有货 → **售罄**
-- Donatella Cinelli Colombini Brunello Di Montalcino Docg 2019：有货 → **售罄**
-- Donatella Cinelli Colombini Brunello Di Montalcino Docg 2019：有货 → **售罄**
-- Les Ormes de Pez 2020：有货 → **售罄**
-- Albert Bichot Chablis 1Er Cru Vaillons Domaine Long Depaquit 2022：有货 → **售罄**
-- Albert Bichot Chablis 1Er Cru Vaillons Domaine Long Depaquit 2022：有货 → **售罄**
-- Faiveley Bourgogne Pinot Noir 2023：有货 → **售罄**
-- Licenciado Rioja Reserva 2020：有货 → **售罄**
-- Pio Cesare Gavi DOCG 2024：有货 → **售罄**
-- Camille de Labrie Chardonnay 2023：有货 → **售罄**
-- Krondorf Stone Altar Barossa Old Vine Shiraz 2024：有货 → **售罄**
-- Krondorf Stone Altar Barossa Old Vine Shiraz 2024：有货 → **售罄**
-- Rongopai Marlborough Sauvignon Blanc 2025：有货 → **售罄**
-- ZONTE'S FOOTSTEP Scarlet Ladybird Rose 2022：有货 → **售罄**
-- Silver Heights Jiayuan Marselan 2021：有货 → **售罄**
-- Silver Heights Jiayuan Pinot Noir 2021：有货 → **售罄**
-- Tread Softly Shiraz 2024：有货 → **售罄**
-- …另有 13 条，见 latest.json
+## 库存变动（103）
+- Vintec CLASSIC Wine Cabinet VWS121SCA-X：有货 → **售罄**
+- The Macallan 18 Years Double Cask · 700 ml：有货 → **售罄**
+- D'Yquem 2023：有货 → **售罄**
+- Wayfarer Pinot Noir The Estate, Magnum 1.5L 2012 · 1.5 L：有货 → **售罄**
+- D'Yquem 375ml 2021 · 375 ml：有货 → **售罄**
+- Laurent-Perrier Brut La Cuvee Champagne NV 1.5L · 1.5 L：有货 → **售罄**
+- Robert Sirugue Vosne Romanee 1er Cru Les Petits Mont 2022：有货 → **售罄**
+- Domaine Roux Pere & FIls Chassagne-Montrachet Les Macherelles Premier Cru 2022：有货 → **售罄**
+- Fabien Coche Pommard Vieilles Vignes 2023：有货 → **售罄**
+- Chateau Branaire Ducru 2012：有货 → **售罄**
+- Joseph Pascal Puligny Montrachet Les Enseigneres Blanc 2024：有货 → **售罄**
+- Joseph Pascal Puligny Montrachet Les Enseigneres Blanc 2024：有货 → **售罄**
+- Patrick Javillier, Bourgogne Blanc Cuvee des Forgets 2023：有货 → **售罄**
+- E. Guigal Chateauneuf du Pape 2021：有货 → **售罄**
+- Miyagikyo Single Malt Whisky · 700 ml：有货 → **售罄**
+- Ken Forrester The Fmc Chenin Blanc 2025：有货 → **售罄**
+- Ken Forrester The Fmc Chenin Blanc 2025：有货 → **售罄**
+- Paul Jaboulet Aine Gigondas Pierre Aiguille Rouge 2020：有货 → **售罄**
+- Il Poggione Brunello di Montalcino 2019 · 375 ml：有货 → **售罄**
+- Ryder Estate Cabernet Sauvignon 2020：有货 → **售罄**
+- Domaine William Fevre Petit Chablis 2025：有货 → **售罄**
+- Domaine William Fevre Petit Chablis 2025：有货 → **售罄**
+- Pichon Comtesse Reserve 375ml 2018 · 375 ml：有货 → **售罄**
+- Te Mata Estate Gamay Noir 2025：有货 → **售罄**
+- PRADOREY Crianza Tempranillo 2020：有货 → **售罄**
+- Fleur de Pedesclaux 2016：有货 → **售罄**
+- Cloudy Bay Sauvignon Blanc 2025：有货 → **售罄**
+- Zaha Cabernet Sauvignon 2022：有货 → **售罄**
+- Bianca Nera Prosecco DOC Extra Dry：有货 → **售罄**
+- Rivera Primitivo Salento IGT 2022：有货 → **售罄**
+- Valle Reale Montepulciano D'Abruzzo DOC 2023：有货 → **售罄**
+- Chapoutier Luberon la Ciboise Rouge 2023：有货 → **售罄**
+- Bellevie Pavillon Merlot 2023：有货 → **售罄**
+- La Roche Brut Vin Mousseux Blanc NV*Damaged Label：有货 → **售罄**
+- Mouton Rothschild 2019：售罄 → **限量/询价**
+- Le Petit Mouton 2013：售罄 → **限量/询价**
+- Figeac - Saint Emilion 2017：售罄 → **限量/询价**
+- PICHON Longueville Comtesse de LALANDE 2017：售罄 → **限量/询价**
+- Malartic Lagraviere 2018：售罄 → **限量/询价**
+- Amrut FUSION Single Malt Whisky 0.70l · 700 ml：有货 → **限量/询价**
+- …另有 63 条，见 latest.json
 
-## 新增评分（1）
-- Clos du Marquis - Saint Julien 2012：Robert Parker-92
+## 新增评分（47）
+- Ch Haut Bages Liberal 2017：WE 94 / WS 93
+- Ch Leoville Poyferre 2023：Score 95
+- Clos du Marquis - Saint Julien 2014：Robert Parker-92
+- Durfort Vivens 2020：JS96-97 / AG93-95
+- Grand Puy Lacoste - Pauillac 2018：Robert Parker-93
+- Haut Batailley, Verso - Pauillac 2017：Robert Parker-90
+- Haut Brion 1996：RP95
+- Haut Brion 2011：RP94 / JS96
+- L'Eglise Clinet 2020：WA97-99
+- La Conseillante 2017：WA97
+- La Conseillante 2020：WA97-99
+- La Mission Haut Brion 2020：WA97-99
+- Lafite Rothschild 1970：V94
+- Lafite Rothschild 2020：WA96-98
+- Lafite Rothschild 2021：WA95-97
+- Lagrange - Saint Julien 2020：Robert Parker-95
+- Larcis Ducasse 2020：WA96-98
+- Latour 2010：RP100 / JS100
+- Latour 2016：JS100, JD100, AG100, V100
+- Le Petit Mouton 2014：RP92
+- Leoville Las Cases 2007：RP92 / AG92
+- Leoville Poyferre 2020：WA95-97
+- Les Forts de Latour 2014：WA93 / JS94
+- Les Forts de Latour 2017 (Ex-Chateau)：V94 / WA93
+- Les Pagodes De Cos 2017：JS94 / WA92
+- Malartic Lagraviere 2016：JS96
+- Malartic Lagraviere 2018：JS93-94
+- Margaux 2021：WA95-97
+- Montrose 2019：WA97 / V99
+- Mouton Rothschild 2000：RP96+ / JS93
+- Mouton Rothschild 2009：JS98
+- Mouton Rothschild 2019：WA92+ / JS96+
+- PICHON Longueville Comtesse de LALANDE 2017：WA94-96 / JS95-96
+- Pavie 2019：WA97+ / JS98+
+- Pavillon Rouge Du Ch. Margaux 2019：WA92+ / JS96+
+- Pavillon Rouge du Chateau Margaux 2014：AG90-92
+- Pontet Canet 2020：WA96-98
+- Quintus 2020：WA95-97
+- Rauzan Segla 2020：WA96-98
+- Smith Haut Lafitte 2019：RP96+ / JS97
+- …另有 7 条，见 latest.json
 
-## 其他变动（154）
-- Chateau Pape Clement 2020：来源 Cornerstone+Straits Wine+Winehours → Straits Wine+Winehours
-- L'Eglise Clinet 2020：来源 Cornerstone+Grand Vin → Grand Vin
-- Canon La Gaffeliere 2007：来源 Ponti → Cornerstone+Ponti
-- Carruades De Lafite 2023：来源 Bottles & Bottles+Cornerstone+Grand Vin+Wine Culture → Bottles & Bottles+Grand Vin+Wine Culture
-- Ch Ducru Beaucaillou 2013：来源 Cornerstone+Crystal → Crystal
-- Ch Haut Brion 1993：来源 Cornerstone+Vinum → Vinum
-- Ch Larcis Ducasse 2020：来源 Cornerstone+Crystal → Crystal
-- Ch Margaux 1994：来源 Cornerstone+Crystal → Crystal
-- Ch Mouton Rothschild (1dmg/OWC) 2000：来源 1855+Cornerstone+Vinum → 1855+Vinum
-- Ch Mouton Rothschild 2009：来源 Cornerstone+Crystal → Crystal
-- Ch Pichon Baron 2017：来源 Cornerstone+Vinum+Winehours+Wines Online → Vinum+Winehours+Wines Online
-- Ch Rauzan Segla 2021：来源 1855+Cornerstone+Crystal+Wine Culture → 1855+Crystal+Wine Culture
-- Ch Saint Pierre 2022：来源 Cornerstone+Crystal+Wine Culture → Crystal+Wine Culture
-- Ch Trotanoy 2017：来源 Cornerstone+Crystal+Wines Online → Crystal+Wines Online
-- Ch la Conseillante 2020：来源 Cornerstone+Crystal → Crystal
-- Ch la Gaffeliere 2022：来源 Cornerstone+Crystal+Wine Culture → Crystal+Wine Culture
-- Ch la Mission Haut Brion 2016：来源 Cornerstone+Crystal+Winehours → Crystal+Winehours
-- Chateau Durfort Vivens Margaux 2020：来源 Bottles & Bottles+Cornerstone → Bottles & Bottles
-- Chateau Haut Brion Pessac-Leognan 1996：来源 1855+Cornerstone → 1855
-- Chateau La Mission Haut Brion Pessac-Leognan 2020：来源 1855+Cornerstone → 1855
-- Chateau La Tour Carnet 2010：来源 Cornerstone+Wines Online → Wines Online
-- Chateau Lafite Rothschild 2012：来源 Cornerstone+Winehours+Wines Online → Winehours+Wines Online
-- Chateau Lafite Rothschild Pauillac 1970 750ml (Ex-Chateau)：来源 1855+Cornerstone → 1855
-- Chateau Leoville Poyferre 2017：来源 Cornerstone+Ponti+Winehours → Ponti+Winehours
-- Chateau Leoville Poyferre St-Julien 2020：来源 1855+Cornerstone → 1855
-- Chateau Les Carmes Haut Brion 2018：来源 Cornerstone+Ponti → Ponti
-- Chateau Malartic Lagraviere Pessac-Leognan 2018：来源 1855+Cornerstone → 1855
-- Chateau Margaux 2017：来源 1855+Cornerstone+Winehours → 1855+Winehours
-- Chateau Meyney 2017：来源 Cornerstone+Ponti → Ponti
-- Chateau Mouton Rothschild Pauillac 1987：来源 1855+Cornerstone → 1855
-- Chateau Pavie 2012：来源 Cornerstone+Winehours → Winehours
-- Chateau Pavie St-Emilion 2019：来源 1855+Cornerstone → 1855
-- Chateau Pichon Longueville Comtesse de Lalande Pauillac 2017：来源 1855+Cornerstone → 1855
-- Chateau Smith Haut Lafitte Pessac-Leognan 2019：来源 1855+Cornerstone → 1855
-- Clerc Milon 2023：来源 Cornerstone+Wine Culture → Wine Culture
-- Clos du Marquis - Saint Julien 2012：来源 Grand Vin → Grand Vin+Pivene
-- Duhart Milon - Pauillac 2017：来源 Cornerstone+Grand Vin+Pivene → Grand Vin+Pivene
-- Duhart Milon 2021：来源 Cornerstone+Crystal+Grand Vin+Wine Culture → Crystal+Grand Vin+Wine Culture
-- Figeac - Saint Emilion 2017：来源 Cornerstone+Pivene → Pivene
-- Figeac 2021：来源 Cornerstone+Crystal+Grand Vin+Wine Culture+Winehours → Crystal+Grand Vin+Wine Culture+Winehours
-- …另有 114 条，见 latest.json
+## 其他变动（225）
+- Kaiken Ultra Malbec 2022：来源 Wines Online → Crystal+Wines Online
+- Penfolds St Henri Shiraz 2022：来源 1855+Crystal → 1855
+- Montes Purple Angel 2021：来源 Crystal+Wines Online → Bottles & Bottles+Crystal+Wines Online
+- Almaviva 2021：来源 1855+Pivene+Wine Culture → 1855+Crystal+Pivene+Wine Culture
+- Alter Ego de Palmer - Margaux 2019：来源 Crystal+Pivene+Wines Online → Pivene+Wines Online
+- Angelus - Saint Emilion (Ex-Chateau) 2014：来源 Crystal+Pivene → Pivene
+- Calon Segur 2020：来源 Crystal+Grand Vin → Grand Vin
+- Calon Segur 2021：来源 1855+Cornerstone+Crystal+Grand Vin+Wine Culture → 1855+Cornerstone+Grand Vin+Wine Culture
+- Calon Segur 2022：来源 Crystal+Grand Vin+Wine Culture → Grand Vin+Wine Culture
+- Calon Segur, Marquis de Calon - Saint Estephe 2022：来源 Wine Culture → Pivene+Wine Culture
+- Carruades De Lafite 2023：来源 Bottles & Bottles+Grand Vin+Wine Culture → Bottles & Bottles+Cornerstone+Grand Vin+Wine Culture
+- Ch Branaire Ducru 2021：来源 1855+Wine Culture → 1855+Crystal+Wine Culture
+- Ch Grand Village 2023：来源 Crystal → Crystal+Vinum
+- Ch Haut Bages Liberal 2017：来源 Crystal → Crystal+Winehours
+- Ch La Conseillante 2019：来源 1855+Crystal+Vinum → 1855+Vinum
+- Ch Leoville Poyferre 2009：来源 Wine Culture → Crystal+Wine Culture
+- Ch Leoville Poyferre 2023：来源 Crystal → Crystal+Wine Culture
+- Ch Mouton Rothschild 2006：来源 Wine Culture → Crystal+Wine Culture
+- Ch Mouton Rothschild 2018：来源 1855+Wines Online → 1855+Crystal+Wines Online
+- Ch Pavie 2005：来源 Vinum → Crystal+Vinum
+- Ch Petrus 2012：来源 1855+Crystal+Vinum → 1855+Vinum
+- Ch Pontet Canet 2009：来源 Crystal+Vinum → Vinum
+- Ch Pontet Canet 2014：来源 1855+Crystal+Ponti+Vinum → 1855+Ponti+Vinum
+- Ch Saint Pierre 2023：来源 Wine Culture → Crystal+Wine Culture
+- Chateau Branaire Ducru 2012：来源 Crystal+Ponti → Ponti
+- Chateau Leoville Poyferre 2014：来源 Crystal+Winehours → Winehours
+- Chateau Margaux 1995：来源 1855+Crystal → 1855
+- Chateau Montrose St-Estephe 1995：来源 1855+Crystal → 1855
+- Chateau Mouton Rothschild Pauillac 2010：来源 1855+Crystal → 1855
+- Chateau Pape Clement Pessac-Leognan 2019：来源 1855+Crystal+Winehours → 1855+Winehours
+- Chateau de Fieuzal 2022：来源 Cornerstone+Crystal → Cornerstone
+- Clarendelle Rouge By Haut Brion 2018：来源 Crystal+Wines Online → Wines Online
+- Clos du Marquis - Saint Julien 2014：来源 Grand Vin → Grand Vin+Pivene
+- Cos d'Estournel 2012：来源 Angra+Grand Vin+Ponti → Angra+Crystal+Grand Vin+Ponti
+- Ducru Beaucaillou 2013：来源 Crystal → Cornerstone+Crystal
+- Ducru Beaucaillou, La Croix de Beaucaillou - Saint Julien 2014：来源 Crystal+Pivene → Pivene
+- Duhart Milon - Pauillac 2017：来源 Grand Vin+Pivene → Cornerstone+Grand Vin+Pivene
+- Duhart Milon 2021：来源 Crystal+Grand Vin+Wine Culture → Cornerstone+Grand Vin+Wine Culture
+- Duhart Milon 2022：来源 Crystal+Grand Vin+Wine Culture → Cornerstone+Crystal+Grand Vin+Wine Culture
+- Durfort Vivens 2020：来源 Bottles & Bottles → Bottles & Bottles+Cornerstone
+- …另有 185 条，见 latest.json
 
 ## 中文名
-- 词典外、暂用规则翻译的酒名：535 个（见 data/zh_missing.json）
+- 词典外、暂用规则翻译的酒名：502 个（见 data/zh_missing.json）
 
 ## 图片
-- 图库共 13,741 张，其中已去除评分标 905 张
+- 图库共 13,784 张，其中已去除评分标 906 张
 
-来源数量：Pivene 1,193→1,192，Crystal 1,284→1,285，Cornerstone 1,707→1,156，Grand Vin 1,675→1,674，Vinum 1,824→1,824，Wine Culture 2,003→2,002，1855 1,492→1,489，Angra 911→911，Wine Connection 364→364，Straits Wine 209→209，Wines Online 1,518→1,518，Wines Wholesales 2,423→2,425，Ponti 1,199→1,199，Winehours 1,354→1,354，Bottles & Bottles 1,020→1,023
+来源数量：Pivene 1,192→1,203，Crystal 1,285→1,167，Cornerstone 1,156→1,706，Grand Vin 1,674→1,674，Vinum 1,824→1,823，Wine Culture 2,002→2,002，1855 1,489→1,489，Angra 911→912，Wine Connection 364→364，Straits Wine 209→209，Wines Online 1,518→1,518，Wines Wholesales 2,425→2,425，Ponti 1,199→1,199，Winehours 1,354→1,354，Bottles & Bottles 1,023→1,021
