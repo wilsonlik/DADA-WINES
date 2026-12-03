@@ -43,6 +43,9 @@ for x in prev:
     for s in x['sources']:
         prev_by_url[s['url']] = x
 matched_prev = set()
+# price_up / price_down hold real changes only: the same merchant listing (same URL) at a new price.
+# The catalogue price is the highest among a wine's sources, so it also moves when a source
+# appears or disappears; that is not a price change and goes to 其他变动 instead.
 added, price_up, price_down, stock_changes, rating_added, src_changes = [], [], [], [], [], []
 for x in new:
     p = next((prev_by_url[s['url']] for s in x['sources'] if s['url'] in prev_by_url), None)
@@ -50,11 +53,16 @@ for x in new:
         added.append(x)
         continue
     matched_prev.add(id(p))
-    if x['price'] != p['price'] and x['price'] is not None and p['price'] is not None and p['price'] > 0:
-        d = (x['price'] - p['price']) / p['price'] * 100
-        (price_up if d > 0 else price_down).append((x, p['price'], x['price'], d))
-    elif x['price'] != p['price']:
-        src_changes.append((x, f"价格 {sgd(p['price'])} → {sgd(x['price'])}"))
+    p_src = {s['url']: s for s in p['sources']}
+    real = False
+    for s in x['sources']:
+        o = p_src.get(s['url'])
+        if o and s['price'] and o['price'] and s['price'] != o['price']:
+            d = (s['price'] - o['price']) / o['price'] * 100
+            (price_up if d > 0 else price_down).append((x, o['price'], s['price'], d, s['site'], s['stock']))
+            real = True
+    if x['price'] != p['price'] and not real:
+        src_changes.append((x, f"展示价 {sgd(p['price'])} → {sgd(x['price'])}（来源变动，非商家调价）"))
     if x['stock'] != p['stock']:
         stock_changes.append((x, p['stock'], x['stock']))
     if x['rating'] and not p['rating']:
@@ -87,7 +95,11 @@ for key, name in [('pivene_all', 'Pivene'), ('cw_all', 'Crystal Wines'), ('cs_al
         L.append(f"- {name}：无记录")
         continue
     fresh = s['ts'][:10] == datetime.now(timezone.utc).strftime('%Y-%m-%d')
-    if s['ok'] and fresh:
+    if s['ok'] and fresh and s.get('warn'):
+        L.append(f"- {name}：⚠️ 抓取不完整，{s['rows']:,} 条（上次 {s['previous']:,}）：{s['warn']}")
+    elif s['ok'] and fresh and s['previous'] and s['rows'] < s['previous'] * 0.85:
+        L.append(f"- {name}：⚠️ 数量骤减，{s['rows']:,} 条（上次 {s['previous']:,}），可能抓取不完整，今天的下架/价格变动需核对")
+    elif s['ok'] and fresh:
         L.append(f"- {name}：✅ 成功，{s['rows']:,} 条（上次 {s['previous']:,}）")
     elif not fresh:
         L.append(f"- {name}：⚠️ 今天没有新抓取（沿用 {s['ts'][:10]} 的数据，{s['rows']:,} 条）")
@@ -111,10 +123,31 @@ section('新上架', sorted(added, key=lambda x: -(x['price'] or 0)),
         lambda x: f"{label(x)} — {sgd(x['price'])} · {ST[x['stock']]} · {'/'.join(SITE[s['site']] for s in x['sources'])}")
 section('下架', sorted(removed, key=lambda x: -(x['price'] or 0)),
         lambda x: f"{label(x)} — 原价 {sgd(x['price'])} · {'/'.join(SITE[s['site']] for s in x['sources'])}")
-section('涨价', sorted(price_up, key=lambda r: -abs(r[3])),
-        lambda r: f"{label(r[0])}：{sgd(r[1])} → **{sgd(r[2])}**（{r[3]:+.0f}%）")
-section('降价', sorted(price_down, key=lambda r: -abs(r[3])),
-        lambda r: f"{label(r[0])}：{sgd(r[1])} → **{sgd(r[2])}**（{r[3]:+.0f}%）")
+pc = lambda r: f"{label(r[0])}：{sgd(r[1])} → **{sgd(r[2])}**（{r[3]:+.0f}%）· {SITE[r[4]]} · {ST[r[5]]}"
+section('涨价', sorted(price_up, key=lambda r: -abs(r[3])), pc)
+section('降价', sorted(price_down, key=lambda r: -abs(r[3])), pc)
+
+# 价差榜: same wine sold by several merchants; gap between the catalogue (highest) price and the
+# cheapest merchant that has it in stock. Above SUSPECT% the listings are probably not the same
+# item (case vs bottle, wrong vintage), so those are listed separately for checking.
+SUSPECT = 40
+spreads, suspects = [], []
+for x in new:
+    ins = [s for s in x['sources'] if s['stock'] == 2 and s['price']]
+    if len({s['site'] for s in x['sources']}) < 2 or not ins or not x['price']:
+        continue
+    lo = min(ins, key=lambda s: s['price'])
+    gap = x['price'] - lo['price']
+    pct = gap / x['price'] * 100
+    if pct > SUSPECT:
+        suspects.append((x, lo, gap, pct))
+    elif pct >= 10:
+        spreads.append((x, lo, gap, pct))
+sp = lambda r: f"{label(r[0])}：展示价 {sgd(r[0]['price'])}，最低有货 **{sgd(r[1]['price'])}**（{SITE[r[1]['site']]}）· 价差 {sgd(r[2])}（{r[3]:.0f}%）"
+section('价差榜（价差 10%–40%，按金额排序）', sorted(spreads, key=lambda r: -r[2]), sp)
+LIMIT, _limit = 10, LIMIT
+section(f'疑似匹配错误（价差超过 {SUSPECT}%，需核对）', sorted(suspects, key=lambda r: -r[2]), sp)
+LIMIT = _limit
 section('库存变动', sorted(stock_changes, key=lambda r: (r[2], -(r[0]['price'] or 0))),
         lambda r: f"{label(r[0])}：{ST[r[1]]} → **{ST[r[2]]}**")
 section('新增评分', rating_added, lambda x: f"{label(x)}：{x['rating']}")
@@ -137,8 +170,12 @@ json.dump({
     'date': today, 'total': len(new), 'total_prev': len(prev),
     'added': [dict(name=label(x), price=x['price'], stock=ST[x['stock']], sources=[s['site'] for s in x['sources']]) for x in added],
     'removed': [dict(name=label(x), price=x['price'], sources=[s['site'] for s in x['sources']]) for x in removed],
-    'price_up': [dict(name=label(x), old=a, new=b, pct=round(d, 1)) for x, a, b, d in price_up],
-    'price_down': [dict(name=label(x), old=a, new=b, pct=round(d, 1)) for x, a, b, d in price_down],
+    'price_up': [dict(name=label(x), old=a, new=b, pct=round(d, 1), site=site, stock=ST[st]) for x, a, b, d, site, st in price_up],
+    'price_down': [dict(name=label(x), old=a, new=b, pct=round(d, 1), site=site, stock=ST[st]) for x, a, b, d, site, st in price_down],
+    'spreads': [dict(name=label(x), price=x['price'], low=lo['price'], low_site=lo['site'], low_url=lo['url'], gap=round(g), pct=round(pc_, 1))
+                for x, lo, g, pc_ in sorted(spreads, key=lambda r: -r[2])],
+    'suspect_matches': [dict(name=label(x), price=x['price'], low=lo['price'], low_site=lo['site'], low_url=lo['url'], gap=round(g), pct=round(pc_, 1))
+                        for x, lo, g, pc_ in sorted(suspects, key=lambda r: -r[2])],
     'stock_changes': [dict(name=label(x), old=ST[a], new=ST[b]) for x, a, b in stock_changes],
     'rating_added': [dict(name=label(x), rating=x['rating']) for x in rating_added],
     'other': [dict(name=label(x), change=c) for x, c in src_changes],

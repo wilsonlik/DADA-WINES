@@ -3,9 +3,9 @@ The listing is rendered client-side, so a headless browser visits the category p
 exactly like a shopper would (24 items per page).
 Row: [category, page, title, href, list_price, offer_price, off_badge, stock_text, buy|enquire, image]
 Type row: [category/type, title, href]"""
-import re, sys, time
+import json, re, sys, time
 from playwright.sync_api import sync_playwright
-from common import UA, save_if_sane
+from common import RAW, UA, save_if_sane
 
 BASE = 'https://shop.cornerstonewines.com/sg'
 CATS = {'france': 'france/all-france', 'italy': 'italy/all-italian', 'spain': 'spain/all-spanish',
@@ -62,11 +62,17 @@ def crawl(page, slug, label, rows_out, with_meta=True):
     add(first, 1)
     for n in range(2, pages + 1):
         res = load_page(page, f'{BASE}/{slug}/page/{n}')
+        for _ in range(2):   # an empty page in the middle of a category is a failed load, not the end
+            if res['rows']:
+                break
+            time.sleep(10)
+            res = load_page(page, f'{BASE}/{slug}/page/{n}')
         if not res['rows']:
-            print(f'  page {n} empty, stopping', file=sys.stderr)
-            break
+            print(f'  page {n} of {pages} empty, stopping', file=sys.stderr)
+            return (n, pages)   # cut short
         add(res, n)
         time.sleep(0.5)
+    return None
 
 
 def main():
@@ -76,12 +82,27 @@ def main():
         ctx = browser.new_context(user_agent=UA, viewport={'width': 1280, 'height': 900})
         page = ctx.new_page()
         page.route(re.compile(r'\.(png|jpg|jpeg|gif|webp|woff2?|svg)(\?.*)?$'), lambda route: route.abort())
+        cut = {}
         for label, slug in CATS.items():
-            crawl(page, slug, label, rows, with_meta=True)
+            short = crawl(page, slug, label, rows, with_meta=True)
+            if short:
+                cut[label] = short
         for label, slug in TYPE_PAGES.items():
             crawl(page, slug, label, types, with_meta=False)
         browser.close()
-    save_if_sane('cs_all', rows)
+    warn = None
+    if cut:
+        # A category that stopped before its last page is an incomplete scrape, not wines being
+        # delisted: keep yesterday's rows for that category and flag it in the report.
+        try:
+            old = json.load(open(RAW / 'cs_all.json'))
+        except Exception:
+            old = []
+        for label in cut:
+            rows = [r for r in rows if r[0] != label] + [r for r in old if r[0] == label]
+        warn = '；'.join(f'{label} 分类第 {n}/{pages} 页起抓取失败' for label, (n, pages) in cut.items()) + '，该分类沿用上次数据'
+        print(f'[cs_all] incomplete: {warn}', file=sys.stderr)
+    save_if_sane('cs_all', rows, warn=warn)
     if types:
         save_if_sane('cs_types', types, min_ratio=0.3)
 
