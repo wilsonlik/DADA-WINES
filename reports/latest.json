@@ -1,617 +1,321 @@
 {
- "date": "2026-12-12",
- "total": 18493,
- "total_prev": 18496,
- "added": [
-  {
-   "name": "Clos Apalta Prelude 2023",
-   "price": 51.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Domaine Dujac Morey Saint Denis 2012*ETA:APRIL",
-   "price": 2328.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Domaine Jean-Marc Bouley Volnay Premier Cru Carelles 2014*ETA:APRIL",
-   "price": 1248.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Domaine Marquis D'Angerville Volnay Premier Cru Fremiets 2017*ETA:APRIL",
-   "price": 1170.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Domaine Stephane Magnien Charmes-Chambertin Grand Cru 2014*ETA:APRIL",
-   "price": 1560.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Domaine Sylvain Cathiard Nuits-Saint Georges Rouge 2018*ETA:APRIL",
-   "price": 2118.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Domaine Taupenot-Merme Morey-Saint-Denis Premier Cru la Riotte 2012*ETA:APRIL",
-   "price": 1248.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Domaine de Montille Volnay Premier Cru les Mitans 2018*ETA:APRIL",
-   "price": 1170.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Dominique Laurent Volnay Premier Cru Clos des Chenes 2004*ETA:APRIL",
-   "price": 1278.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Dujac Fils et Pere Nuits-Saint-Georges Premier Cru Aux Cras 2017*ETA:APRIL",
-   "price": 1548.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Ghislaine Barthod Chambolle Musigny 2017*ETA:APRIL",
-   "price": 1308.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Hubert Lignier Morey-Saint-Denis Premier Cru Clos Baulet 2017*ETA:APRIL",
-   "price": 1056.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Jacques-Frederic Mugnier Nuits Saint Georges Premier Cru Clos de la Marechale Rouge 2013*ETA:APRIL",
-   "price": 1842.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Jean-Marc Vincent Santenay Premier Cru les Gravieres Rouge 2015*ETA:APRIL",
-   "price": 1734.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Joseph Drouhin Gevrey-Chambertin Premier Cru Clos Prieur 2017*ETA:APRIL",
-   "price": 1284.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Joseph Faiveley Clos Saint-Denis Grand Cru 2016*ETA:APRIL",
-   "price": 1848.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Joseph Roty Gevrey-Chambertin Premier Cru Fonteny 2016*ETA:APRIL",
-   "price": 1350.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Maison Louis Jadot Vosne-Romanee Premier Cru les Beaux Monts 2007*ETA:APRIL",
-   "price": 1452.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Maison Roche de Bellene Gevrey Chambertin Premier Cru Champeaux 2011*ETA:APRIL",
-   "price": 1182.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Robert Ampeau Beaune Premier Cru Clos du Roi Rouge 1990*ETA:APRIL",
-   "price": 1338.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Velenosi Montepulciano d ABRUZZO 2022",
-   "price": 29,
-   "stock": "限量/询价",
-   "sources": [
-    "cornerstone"
-   ]
-  },
-  {
-   "name": "Case of 6 – Pierre-Yves Colin-Morey Pernand-Vergelesses Sous Fretille 2018*ETA:APRIL",
-   "price": 1308.0,
-   "stock": "有货",
-   "sources": [
-    "crystal"
-   ]
-  }
- ],
+ "date": "2026-12-13",
+ "total": 18478,
+ "total_prev": 18493,
+ "added": [],
  "removed": [
   {
-   "name": "Latour Martillac 1985",
-   "price": 451,
+   "name": "Chateau La Gaffeliere Saint Emilion Grand Cru 2019",
+   "price": 131.81,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Cape Of Good Hope Sneeuwkrans Pinot Noir 2022",
+   "price": 39.19,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Cape Of Good Hope Sneeuwkrans Pinot Noir 2022",
+   "price": 39.19,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Albert Bichot Petit Chablis 2024",
+   "price": 35.63,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Albert Bichot Petit Chablis 2024",
+   "price": 35.63,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Jean Louis Moissenet Bonnard Mont Poulain Bourgogne Chardonnay 2025",
+   "price": 39.9,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Jean Louis Moissenet Bonnard Mont Poulain Bourgogne Chardonnay 2025",
+   "price": 39.9,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Raoul Gautherin & Fils Chablis Grand Cru Grenouilles 2022",
+   "price": 162,
+   "sources": [
+    "wineculture"
+   ]
+  },
+  {
+   "name": "Mcarthur Ridge Aurora Marlborough Sauvignon Blanc 2025",
+   "price": 25.65,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Quinta Da Fonte Souto Doc Alentejo Blanc 2023",
+   "price": 40.61,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Quinta Da Fonte Souto Doc Alentejo Blanc 2023",
+   "price": 40.61,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Joseph Mellot Reuilly Rose Les Milets 2024",
+   "price": 32.06,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Joseph Mellot Reuilly Rose Les Milets 2024",
+   "price": 32.06,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "De Kuyper Curacao Triple Sec 0.70l · 700 ml",
+   "price": 36,
    "sources": [
     "cornerstone"
    ]
   },
   {
-   "name": "Case of 6 – Alain Hudelot Noellat Vougeot Premier Cru les Petits Vougeots 2018*ETA: End Feb",
-   "price": 1524.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Aurelien Verdet Vosne Romanee Premier Cru les Beaux Monts 2015*ETA: End Feb",
-   "price": 1764.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Camille Giroud Charmes Chambertin Grand Cru 2017*ETA: End Feb",
-   "price": 2100.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Domaine Bonneau du Martray Corton Grand Cru 2014*ETA: End Feb",
-   "price": 2058.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Domaine Chantal Remy Latricieres Chambertin Grand Cru 2014*ETA: End Feb",
-   "price": 1620.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Domaine de Montille Corton Grand Cru le Clos du Roi 2016*ETA: End Feb",
-   "price": 1506.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Lignier Michelot Nuits Saint Georges Premier Cru Aux Murgers 2016*ETA: End Feb",
-   "price": 1206.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Maison Roche de Bellene Echezeaux Grand Cru 2011*ETA: End Feb",
-   "price": 1830.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Nicolas Potel Charmes Chambertin Grand Cru 2002*ETA: End Feb",
-   "price": 1872.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Philippe Roty Gevrey Chambertin Champs Chenys 2015*ETA: End Feb",
-   "price": 1098.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Rapet Pere et Fils Corton Grand Cru les Pougets 2015*ETA: End Feb",
-   "price": 1296.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Robert Ampeau Savigny les Beaune Premier Cru les Lavieres 1993*ETA: End Feb",
-   "price": 1308.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Robert Groffier Gevrey Chambertin les Seuvrees 2014*ETA: End Feb",
-   "price": 1578.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Trapet Pere et Fils Gevrey Chambertin Ostrea 2017*ETA: End Feb",
-   "price": 1194.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Varoilles Gevrey Chambertin Premier Cru la Romanee 2014*ETA: End Feb",
-   "price": 972.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Vincent Dancer Pommard Premier Cru les Pezerolles 2017*ETA: End Feb",
-   "price": 1662.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Saint Clair OMAKA Reserve Pinot Noir 2024",
-   "price": 46,
+   "name": "Bacardi Rum 0.70l · 700 ml",
+   "price": 43,
    "sources": [
     "cornerstone"
-   ]
-  },
-  {
-   "name": "Gregorio Martinez GRAN RESERVA DOC 2015",
-   "price": 52,
-   "sources": [
-    "cornerstone"
-   ]
-  },
-  {
-   "name": "Case of 6 – Charles Van Canneyt Meursault Premier Cru Charmes 2018*ETA: End Feb",
-   "price": 1350.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Pernot Belicard Meursault Premier Cru Perrieres Blanc 2016*ETA: End Feb",
-   "price": 1422.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Pierre Yves Colin Morey Rully les Cailloux 2016*ETA: End Feb",
-   "price": 1686.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Case of 6 – Yann Durieux Cote de Nuits Villages Grands Ponts Blanc 2018*ETA: End Feb",
-   "price": 1494.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "E. Guigal Cotes du Rhone Blanc 2023",
-   "price": 45.0,
-   "sources": [
-    "grandvin"
-   ]
-  },
-  {
-   "name": "E. Guigal Cotes du Rhone Blanc 2024",
-   "price": 45.0,
-   "sources": [
-    "grandvin"
    ]
   }
  ],
  "price_up": [],
  "price_down": [
   {
-   "name": "Claude Dugat, Gevrey Chambertin 2023",
-   "old": 169.0,
-   "new": 148,
-   "pct": -12.4
+   "name": "Joseph Pascal, Bourgogne Cote d'Or Chardonnay 2024",
+   "old": 66.0,
+   "new": 46.0,
+   "pct": -30.3
   },
   {
-   "name": "Domaine Cluny, Gevrey Chambertin Vielles Vignes 2023",
-   "old": 129.0,
-   "new": 90.0,
-   "pct": -30.2
+   "name": "Joseph Pascal, Meursault 2024",
+   "old": 131.0,
+   "new": 91.0,
+   "pct": -30.5
   },
   {
-   "name": "Serafin, Gevrey Chambertin Vieilles Vignes 2022",
-   "old": 229.0,
-   "new": 160.0,
-   "pct": -30.1
-  },
-  {
-   "name": "Dom Perignon (Giftbox) 2015",
-   "old": 339.0,
-   "new": 320.95,
-   "pct": -5.3
+   "name": "Joseph Pascal, Puligny Montrachet Les Enseigneres 2024",
+   "old": 161.0,
+   "new": 112.0,
+   "pct": -30.4
   }
  ],
  "stock_changes": [
   {
-   "name": "Dominique Portet Fontaine Cabernet Sauvignon 2020",
+   "name": "Tread Softly Shiraz 2024",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "Canon 2020",
-   "old": "有货",
-   "new": "限量/询价"
-  },
-  {
-   "name": "Ch Latour a Pomerol 2008",
+   "name": "Chateau Pichon Longueville Baron Pauillac 2012",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "Ch Magdelaine 2010",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Chateau La Gaffeliere Saint Emilion Grand Cru 2019",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Dauvergne & Ranvier Saint-Joseph, Rhone 2021",
-   "old": "售罄",
-   "new": "有货"
-  },
-  {
-   "name": "Cantine Paradiso 1954 Puglia Primitivo 2023",
+   "name": "Domaine Bitouzet-Prieur Volnay 2019",
    "old": "有货",
    "new": "售罄"
   },
   {
    "name": "Cantine Paradiso 1954 Puglia Primitivo 2023",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Ricossa Barbera 2023",
    "old": "售罄",
    "new": "有货"
   },
   {
-   "name": "LUNARIA Coste di Moro Montepulciano D'Abruzzo 2020",
+   "name": "Cantine Paradiso 1954 Puglia Primitivo 2023",
    "old": "售罄",
    "new": "有货"
   },
   {
-   "name": "Domaine Thomson Surveyor Thomson Pinot Noir 2021",
+   "name": "Antinori Tignanello 2014",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "Albert Bichot Petit Chablis 2024",
+   "name": "POGGIO AL CASONE Casone Toscana IGT 2021",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "Albert Bichot Petit Chablis 2024",
+   "name": "Villa Fura Amarone della Valpolicella DOCG 2022",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "Jean Louis Moissenet Bonnard Mont Poulain Bourgogne Chardonnay 2025",
+   "name": "Rupert & Rothschild Classique 2022",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "Jean Louis Moissenet Bonnard Mont Poulain Bourgogne Chardonnay 2025",
+   "name": "Rupert & Rothschild Classique 2022",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "SELBACH-OSTER Zeltinger Sonnenuhr Riesling Spatlese 2023",
+   "name": "CALABRIA FAMILY WINES Richland Chardonnay 2024",
    "old": "售罄",
    "new": "有货"
   },
   {
-   "name": "Cloudy Bay Sauvignon Blanc 2026",
+   "name": "Leeuwin Estate Art Series Sauvignon Blanc 2024",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "De Bortoli the Estate Vineyard Chardonnay 2023",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Domane Serrig Grosse Lage 2021",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "BELLA MODELLA Prosecco DOC Spumante Veneto",
    "old": "售罄",
    "new": "有货"
   },
   {
-   "name": "Mcarthur Ridge Aurora Marlborough Sauvignon Blanc 2025",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Quinta Da Fonte Souto Doc Alentejo Blanc 2023",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Quinta Da Fonte Souto Doc Alentejo Blanc 2023",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "VALDO Elevantum Rose Prosecco DOC Brut 2024",
+   "name": "Taylor's Fine Ruby Port NV",
    "old": "售罄",
    "new": "有货"
   },
   {
-   "name": "Joseph Mellot Reuilly Rose Les Milets 2024",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Joseph Mellot Reuilly Rose Les Milets 2024",
+   "name": "Ardbeg Uigeadail Cask Single Malt Islay Whisky · 700 ml",
    "old": "有货",
    "new": "售罄"
   }
  ],
  "rating_added": [],
- "other": [
-  {
-   "name": "Canon 2020",
-   "change": "来源 Cornerstone+Wine Culture → Cornerstone"
-  },
-  {
-   "name": "E. Guigal Cotes du Rhone Blanc 2025",
-   "change": "来源 Wines Online → Grand Vin+Wines Online"
-  },
-  {
-   "name": "Dom Perignon (Giftbox) 2015",
-   "change": "来源 Grand Vin+Winehours+Wines Online → Grand Vin+Winehours"
-  }
- ],
+ "other": [],
  "status": {
   "pivene_all": {
    "ok": true,
    "rows": 1226,
    "previous": 1226,
-   "ts": "2026-12-12T10:04:57"
+   "ts": "2026-12-13T07:55:59"
   },
   "cw_all": {
    "ok": true,
    "rows": 1152,
-   "previous": 1151,
-   "ts": "2026-12-12T10:06:52"
+   "previous": 1152,
+   "ts": "2026-12-13T07:57:25"
   },
   "cs_all": {
    "ok": true,
-   "rows": 1729,
-   "previous": 1731,
-   "ts": "2026-12-12T10:14:06"
+   "rows": 1726,
+   "previous": 1729,
+   "ts": "2026-12-13T08:04:22"
   },
   "cs_types": {
    "ok": true,
    "rows": 108,
    "previous": 108,
-   "ts": "2026-12-12T10:14:06"
+   "ts": "2026-12-13T08:04:22"
   },
   "gv_all": {
    "ok": true,
    "rows": 1662,
-   "previous": 1663,
-   "ts": "2026-12-12T10:14:11"
+   "previous": 1662,
+   "ts": "2026-12-13T08:04:28"
   },
   "vinum_all": {
    "ok": true,
    "rows": 1822,
    "previous": 1822,
-   "ts": "2026-12-12T10:14:12"
+   "ts": "2026-12-13T08:04:29"
   },
   "wc_all": {
    "ok": true,
-   "rows": 1983,
-   "previous": 1984,
-   "ts": "2026-12-12T10:15:21"
+   "rows": 1982,
+   "previous": 1983,
+   "ts": "2026-12-13T08:05:36"
   },
   "sh_1855": {
    "ok": true,
    "rows": 1715,
    "previous": 1715,
-   "ts": "2026-12-12T10:15:29"
+   "ts": "2026-12-13T08:05:44"
   },
   "sh_straits": {
    "ok": true,
    "rows": 216,
    "previous": 216,
-   "ts": "2026-12-12T10:15:29"
+   "ts": "2026-12-13T08:05:44"
   },
   "sh_wineconn": {
    "ok": true,
    "rows": 497,
    "previous": 497,
-   "ts": "2026-12-12T10:15:31"
+   "ts": "2026-12-13T08:05:46"
   },
   "sh_wholesale": {
    "ok": true,
    "rows": 2835,
    "previous": 2835,
-   "ts": "2026-12-12T10:15:44"
+   "ts": "2026-12-13T08:05:59"
   },
   "sh_winesonl": {
    "ok": true,
    "rows": 1759,
-   "previous": 1761,
-   "ts": "2026-12-12T10:15:53"
+   "previous": 1759,
+   "ts": "2026-12-13T08:06:07"
   },
   "sh_angra": {
    "ok": true,
    "rows": 937,
    "previous": 937,
-   "ts": "2026-12-12T10:15:58"
+   "ts": "2026-12-13T08:06:12"
   },
   "ponti_all": {
    "ok": true,
    "rows": 1202,
    "previous": 1202,
-   "ts": "2026-12-12T10:16:44"
+   "ts": "2026-12-13T08:07:07"
   },
   "bnb_all": {
    "ok": true,
-   "rows": 1080,
+   "rows": 1068,
    "previous": 1080,
-   "ts": "2026-12-12T10:36:30"
+   "ts": "2026-12-13T08:23:44"
   },
   "wh_all": {
    "ok": true,
    "rows": 1885,
-   "previous": 1887,
-   "ts": "2026-12-12T10:17:13"
+   "previous": 1885,
+   "ts": "2026-12-13T08:07:35"
   }
  }
 }
