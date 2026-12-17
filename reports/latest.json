@@ -1,507 +1,1304 @@
 {
- "date": "2026-12-17",
- "total": 18433,
- "total_prev": 18452,
+ "date": "2026-12-18",
+ "total": 18397,
+ "total_prev": 18433,
  "added": [
   {
-   "name": "Case of 12 – Dom Perignon 2013 Gift Box · 12 ml",
-   "price": 3060.0,
+   "name": "Certan de May 2023",
+   "price": 155.0,
    "stock": "有货",
    "sources": [
-    "crystal"
+    "grandvin"
    ]
   },
   {
-   "name": "Case of 6 – Dom Perignon 2013 Gift Box · 6 ml",
-   "price": 1590.0,
+   "name": "Nenin 2023",
+   "price": 115.0,
    "stock": "有货",
    "sources": [
-    "crystal"
+    "grandvin"
    ]
   },
   {
-   "name": "Caol Ila 12YO Single Malt Whisky 0.70l · 700 ml",
-   "price": 95,
-   "stock": "限量/询价",
+   "name": "Duhart Milon - Pauillac 2018",
+   "price": 175.0,
+   "stock": "有货",
    "sources": [
-    "cornerstone"
+    "pivene"
+   ]
+  },
+  {
+   "name": "La Conseillante - Pomerol 2000",
+   "price": 545.0,
+   "stock": "有货",
+   "sources": [
+    "pivene"
+   ]
+  },
+  {
+   "name": "Le Petit Cheval 2023",
+   "price": 260.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Mondot 2021",
+   "price": 65.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Troplong Mondot *Arriving Q4 2026 (Troplong Mondot 2005)",
+   "price": 415.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Troplong Mondot *Arriving Q4 2026 2009",
+   "price": 310.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Troplong Mondot *Arriving Q4 2026 2010",
+   "price": 300.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Troplong Mondot *Arriving Q4 2026 2015",
+   "price": 190.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Troplong Mondot *Arriving Q4 2026 2018",
+   "price": 128.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Troplong Mondot *Arriving Q4 2026 2023",
+   "price": 205.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Fabien Coche Auxey Duresses Rouge 2024",
+   "price": 90.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Marques De Murrieta Gran Reserva 2018",
+   "price": 112.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Napanook (Napanook 2023)",
+   "price": 145.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Ulysses (Ulysses 2023)",
+   "price": 200.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "D'Yquem 375ml 2016 · 375 ml",
+   "price": 440.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Helan Qingxue Jia Bei Lan Baby Feet Petit Manseng 2022 · 375 ml",
+   "price": 99.0,
+   "stock": "有货",
+   "sources": [
+    "1855"
+   ]
+  },
+  {
+   "name": "Smith Haut Lafitte Blanc 2018",
+   "price": 200.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Fabien Coche Bourgogne Aligote Vieilles Vignes 2025",
+   "price": 55.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Fabien Coche Meursault 1er Cru Perrieres 2024",
+   "price": 370.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Fabien Coche Puligny Montrachet 1er Cru Les Folatieres 2024",
+   "price": 220.0,
+   "stock": "有货",
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Cantine Volpi Moscato Frizzante 2024",
+   "price": 38.0,
+   "stock": "有货",
+   "sources": [
+    "ponti"
+   ]
+  },
+  {
+   "name": "DOM Perignon Vintage 2018 Without Gb",
+   "price": 269.0,
+   "stock": "有货",
+   "sources": [
+    "bnb"
    ]
   }
  ],
  "removed": [
   {
-   "name": "Calon Segur - Saint Estephe 2015",
-   "price": 283.0,
+   "name": "Zaha Cabernet Sauvignon 2022",
+   "price": 39.0,
    "sources": [
-    "pivene"
+    "crystal"
    ]
   },
   {
-   "name": "Cos d'Estournel - Saint Estephe 2014",
-   "price": 257.0,
+   "name": "Leeuwin Estate Siblings Shiraz 2023",
+   "price": 56.0,
    "sources": [
-    "pivene"
+    "1855"
    ]
   },
   {
-   "name": "Louis Latour Chateau CORTON GRANCEY 2016",
-   "price": 223,
+   "name": "Pirramimma Cabernet Sauvignon 2022",
+   "price": 27.0,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "De Bortoli Db Family Sel Merlot 2024",
+   "price": 18.5,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "De Bortoli Melba Reserve Cabernet Sauvignon 2021",
+   "price": 54.0,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "De Bortoli Woodfired Heathcote Shiraz 2020",
+   "price": 28.5,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "De Bortoli Woodfired Heathcote Shiraz 2022",
+   "price": 28.5,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "De Bortoli the Estate Vineyard Pinot Noir 2024",
+   "price": 39.0,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "La Boheme Cabernet & Sangiovese 2022",
+   "price": 23.2,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Montes Alpha Special Cuvee Cabernet Sauvignon 2021",
+   "price": 34.8,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Montes Outer Limits Albarino 2025",
+   "price": 30.5,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Montes Alpha M 2014",
+   "price": 105.0,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Silver Heights Jiayuan Marselan 2021",
+   "price": 33.5,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Silver Heights Jiayuan Marselan 2022",
+   "price": 33.5,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Silver Heights Jiayuan Pinot Noir 2021",
+   "price": 33.5,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Bellevie Pavillon Merlot 2023",
+   "price": 14.8,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Fleur de Pedesclaux 2016",
+   "price": 42.0,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Le Petit Smith Haut Lafitte 2016",
+   "price": 93,
    "sources": [
     "cornerstone"
    ]
   },
   {
-   "name": "Michel Gaunoux, Pommard 1er Cru Grands Epenots 2018",
-   "price": 218.0,
-   "sources": [
-    "pivene"
-   ]
-  },
-  {
-   "name": "Donnafugata Mille e Una Notte 2020",
-   "price": 139.0,
-   "sources": [
-    "winesonl"
-   ]
-  },
-  {
-   "name": "Grosset, Polish Hill Riesling 2025",
-   "price": 75.0,
-   "sources": [
-    "pivene"
-   ]
-  },
-  {
-   "name": "Henri Boillot Puligny Montrachet Clos de la Mouchere 1ER Cru 2023",
-   "price": 285.0,
+   "name": "Reserve de Sociando Mallet 2016",
+   "price": 42.0,
    "sources": [
     "crystal"
    ]
   },
   {
-   "name": "Henri Boillot Puligny Montrachet les Pucelles 1ER Cru 2023",
-   "price": 355.0,
+   "name": "[12.12 Sales] Chateau Lafite Rothschild 2017",
+   "price": 938.0,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "[12.12 Sales] Chateau Lafite Rothschild 2018",
+   "price": 988.0,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Domaine Felettig Chambolle Musigny les Fuees 2022",
+   "price": 174.0,
    "sources": [
     "crystal"
    ]
   },
   {
-   "name": "Labruyere Prieur Chassagne Montrachet Morgeot Blanc 2023",
-   "price": 228.0,
+   "name": "Jacques Boyd 2018",
+   "price": 51.6,
    "sources": [
     "crystal"
    ]
   },
   {
-   "name": "Marc Morey Chassagne Montrachet Morgeot 1ER Cru 2024",
-   "price": 190.0,
+   "name": "Louis Latour Gevrey Chambertin 2022",
+   "price": 104.4,
    "sources": [
     "crystal"
    ]
   },
   {
-   "name": "Marc Morey Chassagne Montrachet Vergers 1ER Cru 2024",
-   "price": 190.0,
+   "name": "Louis Latour Vosne Romanee Rouge 2023",
+   "price": 114.6,
    "sources": [
     "crystal"
    ]
   },
   {
-   "name": "Marc Morey Chassagne Montrachet Virondot 1ER Cru 2024",
-   "price": 190.0,
+   "name": "Beauchatel Cabernet Sauvignon 2021 · 375 ml",
+   "price": 9.2,
    "sources": [
     "crystal"
    ]
   },
   {
-   "name": "Marc Morey Puligny Montrachet les Pucelles 1ER Cru 2024",
-   "price": 320.0,
+   "name": "Chapoutier Luberon la Ciboise Rouge 2023",
+   "price": 26.4,
    "sources": [
     "crystal"
    ]
   },
   {
-   "name": "Vincent & Sophie Morey Chassagne Montrachet 2024",
-   "price": 140.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Vincent & Sophie Morey Chassagne Montrachet Embrazees 1ER Cru 2024",
-   "price": 180.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Vincent & Sophie Morey Chassagne Montrachet Morgeot 2024",
-   "price": 180.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Vincent & Sophie Morey Puligny Montrachet 2024",
-   "price": 150.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Vincent & Sophie Morey Puligny Montrachet Truffiere 1ER Cru 2024",
-   "price": 250.0,
-   "sources": [
-    "crystal"
-   ]
-  },
-  {
-   "name": "Chateau de la Font du Loup, Cotes du Rhone Blanc 2024",
-   "price": 55.0,
-   "sources": [
-    "pivene"
-   ]
-  },
-  {
-   "name": "Egon Muller, Scharzhof Riesling 2025",
-   "price": 104.0,
-   "sources": [
-    "pivene"
-   ]
-  },
-  {
-   "name": "Gunderloch, Villa Riesling QBA 2024",
-   "price": 48.0,
-   "sources": [
-    "pivene"
-   ]
-  },
-  {
-   "name": "Poli - Sassicaia Grappa 0.50l · 500 ml",
-   "price": 168,
+   "name": "Domaine des Bosquets Gigondas 2021",
+   "price": 79,
    "sources": [
     "cornerstone"
+   ]
+  },
+  {
+   "name": "Valle Reale Montepulciano D'Abruzzo DOC 2023",
+   "price": 26.5,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Clerico Langhe Dolcetto Dop Visadi 2024",
+   "price": 26.0,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Clerico Langhe Nebbiolo Dop Capisme-E 2024",
+   "price": 40.0,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Enzo Bartoli Barbera DASTI Superiore DOCG 2020",
+   "price": 31.2,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Rivera Primitivo Salento IGT 2022",
+   "price": 27.0,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Lamole di Lamole Campolungo 2021",
+   "price": 55.2,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Lamole di Lamole Duelame Chianti Classico 2022",
+   "price": 28.8,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Tasca D'Almerita Lamuri 2021",
+   "price": 30.6,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Zenato Ripassa Valp Ripasso DOC Superiore 2020",
+   "price": 45.6,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Trinity Hill Hawke's Bay Syrah 2022",
+   "price": 23.2,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Terroir Al Limit les Tosses 2017",
+   "price": 179.5,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Arzuaga Pago Mota 2024",
+   "price": 24.0,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Marques de Caceres Reserva Red 2019",
+   "price": 40.2,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Marques De Murrieta Gran Reserva 2016",
+   "price": 112.0,
+   "sources": [
+    "grandvin"
+   ]
+  },
+  {
+   "name": "Dvo Napa Valley Red 2020*Damaged Label",
+   "price": 217.5,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Kalleske Elenore Semillon 2024",
+   "price": 23.6,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Montes Outer Limits Sauvignon Blanc 2024",
+   "price": 30.5,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Jia Bei Lan Baby Feet Petit Manseng 2022 · 375 ml",
+   "price": 99.0,
+   "sources": [
+    "1855"
+   ]
+  },
+  {
+   "name": "La Roche Brut Vin Mousseux Blanc NV*Damaged Label",
+   "price": 14.4,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Chateau de Meursault LES CHARMES Dessus BLANC 2020",
+   "price": 181,
+   "sources": [
+    "cornerstone"
+   ]
+  },
+  {
+   "name": "Emmanuel Rouget Bourgogne Aligote 2022",
+   "price": 68,
+   "sources": [
+    "wineculture"
+   ]
+  },
+  {
+   "name": "Schloss Johannisberg Grunlack Riesling Spatlase 2022",
+   "price": 90.0,
+   "sources": [
+    "1855"
+   ]
+  },
+  {
+   "name": "Cantine Volpi Moscato Frizzante 2023",
+   "price": 38.0,
+   "sources": [
+    "ponti"
+   ]
+  },
+  {
+   "name": "Mesa Primo Bianco Vermentino di Sardegna DOC 2024",
+   "price": 26.0,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "La Spiaggia Sparkling Glera 2025",
+   "price": 29.5,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Marques de Caceres Rose 2024",
+   "price": 20.5,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "De Bortoli Noble One Botrytis Semillon 2018 · 375 ml",
+   "price": 40.2,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "De Bortoli Noble One Botrytis Semillon 2021 · 375 ml",
+   "price": 40.2,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Castello Monterinaldi Vin Santo Del Chianti Classico DOC 2016, · 375 ml",
+   "price": 41.33,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Castello Monterinaldi Vin Santo Del Chianti Classico DOC 2016, · 375 ml",
+   "price": 41.33,
+   "sources": [
+    "bnb"
+   ]
+  },
+  {
+   "name": "Quinta Do Noval Colheita Tawny Port 1995",
+   "price": 141.0,
+   "sources": [
+    "crystal"
+   ]
+  },
+  {
+   "name": "Quinta Do Noval Fine White Port NV",
+   "price": 21.6,
+   "sources": [
+    "crystal"
    ]
   }
  ],
- "price_up": [],
- "price_down": [
+ "price_up": [
+  {
+   "name": "Ch Haut Bailly 2021",
+   "old": 156,
+   "new": 185.0,
+   "pct": 18.6
+  },
+  {
+   "name": "Figeac 2023",
+   "old": 292,
+   "new": 320.0,
+   "pct": 9.6
+  },
   {
    "name": "Haut Bailly 2018",
-   "old": 235.0,
-   "new": 198.0,
-   "pct": -15.7
+   "old": 198.0,
+   "new": 210.0,
+   "pct": 6.1
   },
   {
-   "name": "Haut Bailly 2017",
-   "old": 175.0,
-   "new": 172.0,
-   "pct": -1.7
+   "name": "Hosanna 2023",
+   "old": 208,
+   "new": 220.0,
+   "pct": 5.8
   },
   {
-   "name": "Haut Bailly 2021",
-   "old": 208.0,
-   "new": 156,
-   "pct": -25.0
-  },
-  {
-   "name": "Haut Bailly 2022",
-   "old": 275.0,
-   "new": 248,
-   "pct": -9.8
-  },
-  {
-   "name": "Haut Bailly 2023",
-   "old": 215.0,
-   "new": 192,
-   "pct": -10.7
-  },
-  {
-   "name": "Bruno Rocca, Barbaresco 2023",
-   "old": 115.0,
+   "name": "La Dame de Montrose 2015",
+   "old": 72.0,
    "new": 80.0,
-   "pct": -30.4
+   "pct": 11.1
   },
   {
-   "name": "Bruno Rocca, Barbaresco Curra 2020",
-   "old": 197.0,
-   "new": 137.0,
-   "pct": -30.5
+   "name": "La Mission Haut Brion 2023",
+   "old": 378.0,
+   "new": 380.0,
+   "pct": 0.5
   },
   {
-   "name": "Bruno Rocca, Barbaresco Rabaja 2020",
-   "old": 197.0,
-   "new": 137.0,
-   "pct": -30.5
+   "name": "Leoville Barton 2023",
+   "old": 128.0,
+   "new": 130.0,
+   "pct": 1.6
+  },
+  {
+   "name": "Leoville Las Cases 2023",
+   "old": 294,
+   "new": 300.0,
+   "pct": 2.0
+  },
+  {
+   "name": "Les Carmes Haut Brion 2023",
+   "old": 170,
+   "new": 172.0,
+   "pct": 1.2
+  },
+  {
+   "name": "Margaux 2023",
+   "old": 728.0,
+   "new": 745.0,
+   "pct": 2.3
+  },
+  {
+   "name": "Pontet Canet 2023",
+   "old": 138.0,
+   "new": 150.0,
+   "pct": 8.7
+  },
+  {
+   "name": "Vieux Chateau Certan 2023",
+   "old": 356,
+   "new": 390.0,
+   "pct": 9.6
+  },
+  {
+   "name": "Alain Hudelot-Noellat Clos de Vougeot Grand Cru 2024",
+   "old": 435.0,
+   "new": 440.0,
+   "pct": 1.1
+  },
+  {
+   "name": "Alain Hudelot-Noellat Richebourg Grand Cru 2024",
+   "old": 1585.0,
+   "new": 1600.0,
+   "pct": 0.9
+  },
+  {
+   "name": "Alain Hudelot-Noellat Romanee St Vivant Grand Cru 2024",
+   "old": 1400.0,
+   "new": 1420.0,
+   "pct": 1.4
+  },
+  {
+   "name": "Faiveley Beaune 1er Cru \"Clos de L'Ecu\" Monopole 2024",
+   "old": 95.0,
+   "new": 145.0,
+   "pct": 52.6
+  },
+  {
+   "name": "Faiveley Chambertin \"Clos de Beze\" Ouvrees Rodin Grand Cru 2024",
+   "old": 1000.0,
+   "new": 1200.0,
+   "pct": 20.0
+  },
+  {
+   "name": "Faiveley Chambertin Clos de Beze Grand Cru 2024",
+   "old": 530.0,
+   "new": 583.0,
+   "pct": 10.0
+  },
+  {
+   "name": "Faiveley Chambolle-Musigny 1er Cru \"Les Charmes\" 2024",
+   "old": 169.0,
+   "new": 190.0,
+   "pct": 12.4
+  },
+  {
+   "name": "Faiveley Corton Clos des Cortons Faiveley Grand Cru 2024",
+   "old": 332.0,
+   "new": 350.0,
+   "pct": 5.4
+  },
+  {
+   "name": "Faiveley Gevrey-Chambertin 1er Cru \"Clos des Issarts\" Monopole 2024",
+   "old": 181.0,
+   "new": 210.0,
+   "pct": 16.0
+  },
+  {
+   "name": "Faiveley Gevrey-Chambertin 1er Cru \"Les Cazetiers\" 2024",
+   "old": 191.0,
+   "new": 210.0,
+   "pct": 9.9
+  },
+  {
+   "name": "Faiveley Mazis Chambertin Grand Cru 2024",
+   "old": 310.0,
+   "new": 450.0,
+   "pct": 45.2
+  },
+  {
+   "name": "Cesari Il Bosco Amarone della Valpolicella Classico 2021",
+   "old": 145.0,
+   "new": 159.0,
+   "pct": 9.7
+  },
+  {
+   "name": "Dominus, Napanook 2023",
+   "old": 142.0,
+   "new": 145.0,
+   "pct": 2.1
+  },
+  {
+   "name": "Domaine de Chevalier Blanc 2023",
+   "old": 166,
+   "new": 170.0,
+   "pct": 2.4
+  },
+  {
+   "name": "La Clarte de Haut Brion Blanc 2023",
+   "old": 160.0,
+   "new": 210.0,
+   "pct": 31.2
+  },
+  {
+   "name": "Alain Hudelot-Noellat Meursault Clos des Ecoles 2024",
+   "old": 140.0,
+   "new": 150.0,
+   "pct": 7.1
+  },
+  {
+   "name": "Billaud-Simon Chablis 2024",
+   "old": 51.0,
+   "new": 60.0,
+   "pct": 17.6
+  },
+  {
+   "name": "Faiveley Batard Montrachet Grand Cru 2024",
+   "old": 646.0,
+   "new": 710.0,
+   "pct": 9.9
+  },
+  {
+   "name": "Faiveley Bienvenues-Batard-Montrachet Grand Cru 2024",
+   "old": 545.0,
+   "new": 600.0,
+   "pct": 10.1
+  },
+  {
+   "name": "Faiveley Corton Charlemagne Grand Cru 2024",
+   "old": 373.0,
+   "new": 430.0,
+   "pct": 15.3
+  },
+  {
+   "name": "Faiveley Puligny-Montrachet 1er Cru \"Champ Gain\" 2024",
+   "old": 155.0,
+   "new": 200.0,
+   "pct": 29.0
+  },
+  {
+   "name": "Faiveley Puligny-Montrachet 1er Cru \"Les Garenne\" 2024",
+   "old": 155.0,
+   "new": 200.0,
+   "pct": 29.0
+  },
+  {
+   "name": "Schlumberger Riesling Kitterle Grand Cru 2019",
+   "old": 85.0,
+   "new": 90.0,
+   "pct": 5.9
+  }
+ ],
+ "price_down": [
+  {
+   "name": "Ch Pichon Lalande 2001",
+   "old": 4087.5,
+   "new": 3924.0,
+   "pct": -4.0
+  },
+  {
+   "name": "Smith Haut Lafitte 2019",
+   "old": 218.0,
+   "new": 151,
+   "pct": -30.7
+  },
+  {
+   "name": "Geantet Pansiot, Marsannay Champs Perdrix 2022",
+   "old": 140.0,
+   "new": 98.0,
+   "pct": -30.0
+  },
+  {
+   "name": "Jean Fournier, Marsannay Es Chezots 2022",
+   "old": 109.0,
+   "new": 76.0,
+   "pct": -30.3
+  },
+  {
+   "name": "Jean Fournier, Marsannay Trois Terres Vieilles Vignes 2022",
+   "old": 159.0,
+   "new": 111.0,
+   "pct": -30.2
+  },
+  {
+   "name": "Dominus 1500ml 2023 · 1.5 L",
+   "old": 780.0,
+   "new": 680.0,
+   "pct": -12.8
   }
  ],
  "stock_changes": [
   {
-   "name": "Domaine Brunely Grenache, Syrah 2024",
-   "old": "售罄",
-   "new": "有货"
+   "name": "Nittardi Nectar Dei 2020",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "BODEGA MALMA Chacra La Papay Malbec 2024",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Susana Balbo Crios Malbec 2022",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "CALABRIA 3 Bridges Shiraz 2024",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Henschke Keyneton Euphonium Barossa Valley 2020",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Sons Of Eden Romulus Barossa Valley Old Vine Shiraz 2020",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "WILLIAM FEVRE Espino Pinot Noir 2023",
+   "old": "有货",
+   "new": "售罄"
   },
   {
    "name": "Haut Bailly 2018",
+   "old": "售罄",
+   "new": "有货"
+  },
+  {
+   "name": "Louis Latour Nuits St Georges 2017",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "El Enemigo As Bravas Malbec 2018",
+   "name": "Louis Latour Nuits St Georges 2017",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "Teusner The Dog Strangler 2022",
+   "name": "Smith Haut Lafitte 2019",
+   "old": "有货",
+   "new": "限量/询价"
+  },
+  {
+   "name": "Chateau de Saint Cosme, Gigondas Le Claux 2019",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "Angelus - Saint Emilion (Ex-Chateau) 2014",
+   "name": "Domaine de la Mordoree, Lirac La Reine des Bois 2007",
    "old": "售罄",
    "new": "有货"
   },
   {
-   "name": "Ch Cos D'Estournel 2013",
+   "name": "Beni Di Batasiolo Barolo Briccolina 2014/2015",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "Chateau Duhart Milon Domains Barons de Rothschild Pauillac 2020",
-   "old": "售罄",
-   "new": "有货"
-  },
-  {
-   "name": "Clos Du Marquis St-Julien 2002",
+   "name": "Beni Di Batasiolo Barolo Briccolina 2014/2015",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "Leoville Las Cases - Saint Julien 1995",
+   "name": "Oddero, Barolo Bussia Vigna Mondoca Riserva 2017",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Fontodi Pinot Nero Case Via 2019",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Ornellaia (Ornellaia 2023)",
+   "old": "限量/询价",
+   "new": "有货"
+  },
+  {
+   "name": "Villa Fura Amarone della Valpolicella DOCG 2022",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Comando G, Rozas 1er Cru 2013",
    "old": "售罄",
    "new": "有货"
   },
   {
-   "name": "Leoville Las Cases - Saint Julien 1996",
+   "name": "Comando G, Rozas 1er Cru 2014",
    "old": "售罄",
    "new": "有货"
   },
   {
-   "name": "Pichon Longueville Comtesse de Lalande - Pauillac 2006",
-   "old": "售罄",
-   "new": "有货"
-  },
-  {
-   "name": "Jean Michel Guillon, Gevrey Chambertin 1er Cru Les Champonnets 2022",
-   "old": "售罄",
-   "new": "有货"
-  },
-  {
-   "name": "LUNARIA Bucefalo Primitivo Appassite 2025",
-   "old": "售罄",
-   "new": "有货"
-  },
-  {
-   "name": "Castello di Querceto Cignale 2020",
-   "old": "售罄",
-   "new": "有货"
-  },
-  {
-   "name": "Cesari Il Bosco Amarone della Valpolicella Classico 2021",
-   "old": "售罄",
-   "new": "有货"
-  },
-  {
-   "name": "Tinazzi Valpolicella Ripasso Superiore 2023",
+   "name": "Comando G, Rozas 1er Cru 2018",
    "old": "售罄",
    "new": "有货"
   },
   {
    "name": "Licenciado Rioja Reserva 2020",
-   "old": "售罄",
-   "new": "有货"
-  },
-  {
-   "name": "Catena Zapata Adrianna Vineyard White Bones Chardonnay 2021",
-   "old": "售罄",
-   "new": "有货"
-  },
-  {
-   "name": "EVOI Reserve Chardonnay 2022",
-   "old": "售罄",
-   "new": "有货"
-  },
-  {
-   "name": "Jia Bei Lan Baby Feet Petit Manseng 2022 · 375 ml",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "L'Artisan Chardonnay IGP Pays d'Oc 2024",
-   "old": "售罄",
-   "new": "有货"
-  },
-  {
-   "name": "Perrier Jouet Brut NV Champagne",
+   "name": "CALABRIA FAMILY WINES Richland Chardonnay 2024",
    "old": "有货",
-   "new": "限量/询价"
+   "new": "售罄"
   },
   {
-   "name": "Juyondai, Ryusen Junmai Daiginjo NV · 720 ml",
+   "name": "Domaine Daniel-Etienne Defaix Chablis Blanchot Grand Cru 2013",
    "old": "售罄",
    "new": "有货"
   },
   {
-   "name": "Juyondai, Soko Daiginjo NV · 1.8 L",
+   "name": "Domaine William Fevre Chablis Les Clos Grand Cru 2022",
    "old": "售罄",
    "new": "有货"
   },
   {
-   "name": "Kokuryu, Ishidaya Junmai Daiginjo NV · 720 ml",
+   "name": "Francois Gaunoux, Meursault Clos de Meix Chavaux Monopole 2022",
    "old": "售罄",
    "new": "有货"
   },
   {
-   "name": "Kokuryu, Nizaemon Junmai Daiginjo NV · 720 ml",
+   "name": "Francois Gaunoux, Meursault Le Clos de Tavaux Monopole 2022",
    "old": "售罄",
    "new": "有货"
+  },
+  {
+   "name": "Chateau d'Aqueria Lirac Blanc 2024",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Robert Weil Kiedrich Grafenberg Riesling Auslese 375ml 2022 · 375 ml",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Ocean Bay Sauvignon Blanc 2026",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Fontanafredda Alta Langa Limited Edition Brut 2022",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Fontanafredda Alta Langa Limited Edition Brut 2022",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Juyondai, Ryugetsu Junmai Daiginjo NV · 720 ml",
+   "old": "有货",
+   "new": "售罄"
   }
  ],
  "rating_added": [],
  "other": [
   {
-   "name": "Haut Bailly 2018",
-   "change": "来源 Crystal+Grand Vin → Grand Vin"
+   "name": "Silver Heights (和合) Family Red 2020",
+   "change": "来源 Crystal+Wines Online → Wines Online"
   },
   {
-   "name": "Ch Cos D'Estournel 2008",
-   "change": "来源 Crystal+Pivene → Crystal"
+   "name": "Ch Haut Bailly 2021",
+   "change": "来源 Wine Culture → Crystal+Wine Culture"
+  },
+  {
+   "name": "Ch Haut Bailly 2022",
+   "change": "来源 Wine Culture → Crystal+Wine Culture"
+  },
+  {
+   "name": "Ch Haut Bailly 2023",
+   "change": "来源 Wine Culture → Crystal+Wine Culture"
+  },
+  {
+   "name": "Ch Lafite Rothschild 2017",
+   "change": "来源 Vinum+Winehours+Wines Online → Bottles & Bottles+Vinum+Winehours+Wines Online"
+  },
+  {
+   "name": "Figeac 2023",
+   "change": "来源 Wine Culture → Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Giscours - Margaux 2014",
+   "change": "来源 Crystal+Pivene+Wines Online → Crystal+Grand Vin+Pivene+Wines Online"
+  },
+  {
+   "name": "Giscours 2012",
+   "change": "来源 1855+Crystal → 1855+Crystal+Grand Vin"
   },
   {
    "name": "Haut Bailly 2017",
-   "change": "来源 1855+Crystal+Grand Vin → 1855+Grand Vin"
+   "change": "来源 1855+Grand Vin → 1855+Crystal+Grand Vin"
+  },
+  {
+   "name": "Haut Bailly 2018",
+   "change": "来源 Grand Vin → Crystal+Grand Vin"
   },
   {
    "name": "Haut Bailly 2020",
-   "change": "来源 Crystal+Grand Vin+Wine Culture → Grand Vin+Wine Culture"
+   "change": "来源 Grand Vin+Wine Culture → Crystal+Grand Vin+Wine Culture"
   },
   {
-   "name": "Haut Bailly 2021",
-   "change": "来源 Crystal+Wine Culture → Wine Culture"
+   "name": "Hosanna 2023",
+   "change": "来源 Wine Culture → Grand Vin+Wine Culture"
   },
   {
-   "name": "Haut Bailly 2022",
-   "change": "来源 Crystal+Wine Culture → Wine Culture"
+   "name": "La Fleur Petrus 2023",
+   "change": "来源 Wine Culture → Grand Vin+Wine Culture"
   },
   {
-   "name": "Haut Bailly 2023",
-   "change": "来源 Crystal+Wine Culture → Wine Culture"
+   "name": "La Mission Haut Brion 2023",
+   "change": "来源 Crystal+Wine Culture → Crystal+Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Lafite Rothschild 2018",
+   "change": "来源 Grand Vin+Wines Online → Bottles & Bottles+Grand Vin+Wines Online"
   },
   {
    "name": "Lafite Rothschild 2023",
-   "change": "来源 Bottles & Bottles+Cornerstone+Crystal+Grand Vin+Wine Culture → Bottles & Bottles+Crystal+Grand Vin+Wine Culture"
+   "change": "来源 Bottles & Bottles+Crystal+Grand Vin+Wine Culture → Bottles & Bottles+Cornerstone+Crystal+Grand Vin+Wine Culture"
   },
   {
-   "name": "Donnafugata, Mille E Una Notte 2021",
-   "change": "来源 Pivene → Pivene+Wines Online"
+   "name": "Langoa Barton 2023",
+   "change": "来源 Crystal+Wine Culture → Crystal+Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Le Clarence de Haut Brion 2023",
+   "change": "来源 Crystal → Crystal+Grand Vin"
+  },
+  {
+   "name": "Le Petit Mouton 2023",
+   "change": "来源 Bottles & Bottles+Cornerstone+Wine Culture → Bottles & Bottles+Cornerstone+Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Leoville Barton 2023",
+   "change": "来源 Crystal+Wine Culture → Crystal+Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Leoville Las Cases 2023",
+   "change": "来源 Wine Culture → Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Leoville Poyferre 2023",
+   "change": "来源 Crystal+Wine Culture → Crystal+Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Les Carmes Haut Brion 2023",
+   "change": "来源 Cornerstone+Wine Culture → Cornerstone+Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Lynch Bages 2023",
+   "change": "来源 Bottles & Bottles+Crystal+Wine Culture → Bottles & Bottles+Crystal+Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Margaux 2023",
+   "change": "来源 Crystal+Wine Culture+Winehours → Crystal+Grand Vin+Wine Culture+Winehours"
+  },
+  {
+   "name": "Pavillon Rouge du Chateau Margaux 2023",
+   "change": "来源 Wine Culture → Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Pichon Lalande 2015",
+   "change": "来源 Wine Culture → Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Pichon Lalande 2023",
+   "change": "来源 Crystal+Wine Culture → Crystal+Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Pontet Canet 2017",
+   "change": "来源 1855+Ponti+Wines Online → 1855+Grand Vin+Ponti+Wines Online"
+  },
+  {
+   "name": "Pontet Canet 2023",
+   "change": "来源 Crystal+Wine Culture → Crystal+Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Smith Haut Lafitte 2019",
+   "change": "来源 1855+Cornerstone → Cornerstone"
+  },
+  {
+   "name": "Talbot 2023",
+   "change": "来源 Crystal+Wine Culture → Crystal+Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Trotanoy 2023",
+   "change": "来源 Wine Culture → Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Vieux Chateau Certan 2023",
+   "change": "来源 Wine Culture → Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Tasca d'Almerita Regaleali Nero d'Avola 2022",
+   "change": "来源 Crystal+Wines Online → Wines Online"
+  },
+  {
+   "name": "Ornellaia (Ornellaia 2023)",
+   "change": "价格 询价 → S$328"
+  },
+  {
+   "name": "Ornellaia (Ornellaia 2023)",
+   "change": "来源 Winehours → Grand Vin+Winehours"
+  },
+  {
+   "name": "Domaine de Chevalier Blanc 2023",
+   "change": "来源 Wine Culture → Grand Vin+Wine Culture"
+  },
+  {
+   "name": "La Clarte de Haut Brion Blanc 2023",
+   "change": "来源 Crystal+Wine Culture → Crystal+Grand Vin+Wine Culture"
+  },
+  {
+   "name": "Moet et Chandon, Dom Perignon 2017",
+   "change": "来源 Bottles & Bottles+Grand Vin+Pivene+Wines Online → Grand Vin+Pivene+Wines Online"
   }
  ],
  "status": {
   "pivene_all": {
    "ok": true,
-   "rows": 1214,
-   "previous": 1222,
-   "ts": "2026-12-17T00:51:10"
+   "rows": 1216,
+   "previous": 1214,
+   "ts": "2026-12-17T22:43:59"
   },
   "cw_all": {
    "ok": true,
-   "rows": 1129,
-   "previous": 1145,
-   "ts": "2026-12-17T00:52:42"
+   "rows": 1086,
+   "previous": 1129,
+   "ts": "2026-12-17T22:45:06"
   },
   "cs_all": {
    "ok": true,
-   "rows": 1719,
-   "previous": 1721,
-   "ts": "2026-12-17T00:59:50"
+   "rows": 1716,
+   "previous": 1719,
+   "ts": "2026-12-17T22:51:48"
   },
   "cs_types": {
    "ok": true,
-   "rows": 107,
+   "rows": 106,
    "previous": 107,
-   "ts": "2026-12-17T00:59:50"
+   "ts": "2026-12-17T22:51:48"
   },
   "gv_all": {
    "ok": true,
-   "rows": 1669,
+   "rows": 1713,
    "previous": 1669,
-   "ts": "2026-12-17T00:59:56"
+   "ts": "2026-12-17T22:51:53"
   },
   "vinum_all": {
    "ok": true,
    "rows": 1822,
    "previous": 1822,
-   "ts": "2026-12-17T00:59:57"
+   "ts": "2026-12-17T22:51:55"
   },
   "wc_all": {
    "ok": true,
-   "rows": 1974,
+   "rows": 1973,
    "previous": 1974,
-   "ts": "2026-12-17T01:01:04"
+   "ts": "2026-12-17T22:52:58"
   },
   "sh_1855": {
    "ok": true,
-   "rows": 1714,
+   "rows": 1711,
    "previous": 1714,
-   "ts": "2026-12-17T01:01:12"
+   "ts": "2026-12-17T22:53:05"
   },
   "sh_straits": {
    "ok": true,
    "rows": 215,
    "previous": 215,
-   "ts": "2026-12-17T01:01:12"
+   "ts": "2026-12-17T22:53:05"
   },
   "sh_wineconn": {
    "ok": true,
    "rows": 498,
    "previous": 498,
-   "ts": "2026-12-17T01:01:14"
+   "ts": "2026-12-17T22:53:07"
   },
   "sh_wholesale": {
    "ok": true,
    "rows": 2835,
    "previous": 2835,
-   "ts": "2026-12-17T01:01:28"
+   "ts": "2026-12-17T22:53:21"
   },
   "sh_winesonl": {
    "ok": true,
    "rows": 1756,
    "previous": 1756,
-   "ts": "2026-12-17T01:01:36"
+   "ts": "2026-12-17T22:53:28"
   },
   "sh_angra": {
    "ok": true,
    "rows": 932,
    "previous": 932,
-   "ts": "2026-12-17T01:01:42"
+   "ts": "2026-12-17T22:53:33"
   },
   "ponti_all": {
    "ok": true,
    "rows": 1203,
    "previous": 1203,
-   "ts": "2026-12-17T01:02:28"
+   "ts": "2026-12-17T22:55:34"
   },
   "bnb_all": {
    "ok": true,
    "rows": 1046,
    "previous": 1046,
-   "ts": "2026-12-17T01:17:59"
+   "ts": "2026-12-17T23:10:51"
   },
   "wh_all": {
    "ok": true,
    "rows": 1896,
    "previous": 1896,
-   "ts": "2026-12-17T01:02:58"
+   "ts": "2026-12-17T22:56:04"
   }
  }
 }
