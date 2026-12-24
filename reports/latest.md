@@ -1,146 +1,135 @@
-# DADA WINES 每日更新报告 — 2026-12-24
-更新时间 2026-12-24 08:10 (新加坡时间)
+# DADA WINES 每日更新报告 — 2026-12-25
+更新时间 2026-12-25 07:51 (新加坡时间)
 
 ## 概览
-- 产品总数：18,416 → **18,420**（+4）
-- 新上架 13，下架 9，涨价 34，降价 4，库存变动 36，新增评分 0
-- 目前售罄 2255，限量/询价 964，有货 15201
+- 产品总数：18,420 → **18,418**（-2）
+- 新上架 1，下架 3，涨价 24，降价 32，库存变动 25，新增评分 0
+- 目前售罄 2258，限量/询价 962，有货 15198
 
 ## 来源站抓取状态
-- Pivene：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，1,193 条）
-- Crystal Wines：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，0 条）
-- Cornerstone：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，1,708 条）
-- Grand Vin：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，1,747 条）
-- Vinum：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，0 条）
-- Wine Culture：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，0 条）
-- 1855 The Bottle Shop：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，1,721 条）
-- Angra：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，931 条）
-- Wine Connection：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，471 条）
-- Straits Wine：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，214 条）
-- Wines Online：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，1,756 条）
-- Wines Wholesales：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，2,835 条）
-- Ponti：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，1,204 条）
-- Winehours：⚠️ 今天没有新抓取（沿用 2026-12-23 的数据，1,896 条）
-- Bottles & Bottles：✅ 成功，1,064 条（上次 1,066）
+- Pivene：✅ 成功，1,193 条（上次 1,193）
+- Crystal Wines：❌ 抓取异常，只拿到 0 条（上次 1,108），已沿用旧数据
+- Cornerstone：✅ 成功，1,705 条（上次 1,708）
+- Grand Vin：✅ 成功，1,747 条（上次 1,747）
+- Vinum：❌ 抓取异常，只拿到 0 条（上次 1,821），已沿用旧数据
+- Wine Culture：❌ 抓取异常，只拿到 0 条（上次 1,967），已沿用旧数据
+- 1855 The Bottle Shop：✅ 成功，1,723 条（上次 1,721）
+- Angra：✅ 成功，931 条（上次 931）
+- Wine Connection：✅ 成功，471 条（上次 471）
+- Straits Wine：✅ 成功，214 条（上次 214）
+- Wines Online：✅ 成功，1,756 条（上次 1,756）
+- Wines Wholesales：✅ 成功，2,835 条（上次 2,835）
+- Ponti：✅ 成功，1,204 条（上次 1,204）
+- Winehours：✅ 成功，1,896 条（上次 1,896）
+- Bottles & Bottles：✅ 成功，1,064 条（上次 1,064）
 
-## 新上架（13）
-- Remoissenet Clos de Vougeot Grand Cru 2007 — S$470 · 有货 · Grand Vin
-- Pol Roger Champagne Winston Churchill 2018 — S$428 · 有货 · 1855
-- Robert Weil Riesling Monte Vacano 2023 — S$380 · 有货 · Grand Vin
-- Chateau Cos D'Estournel St-Estephe 2006 — S$329 · 售罄 · 1855
-- Dom Perignon Damien Hirst Brut Limited Edition GiftBox 2018 — S$320 · 有货 · Grand Vin
-- Meo Camuzet NSG 1er Cru Aux Boudots 2022 — S$298 · 售罄 · Grand Vin
-- Meo Camuzet NSG 1er Cru Aux Boudots 2023 — S$298 · 有货 · Grand Vin
-- De Pez Cru 1500ml 2008 · 1.5 L — S$200 · 有货 · Grand Vin
-- Summer Dreams The Sun Also Rises Chardonnay 2024 — S$195 · 有货 · Grand Vin
-- Remoissenet Gevrey Chambertin 1er Cru Poissenot 2020 — S$180 · 有货 · Grand Vin
-- Domaine Vacheron Sancerre Les Garennes Blanc 2023 — S$95 · 有货 · Grand Vin
-- Schlumberger les Princes Abbes Pinot Noir 2016 — S$45 · 有货 · Grand Vin
-- The Hidden Sea Shiraz 2021 — S$38 · 有货 · Wine Connection
+## 新上架（1）
+- Comte Lafond Sancerre Grande Cuvee Cuvee 2023 — S$67 · 有货 · Ponti
 
-## 下架（9）
-- Louis Roederer Cristal Brut 2002 — 原价 S$590 · Grand Vin
-- Louis Roederer Cristal Brut 2006 — 原价 S$500 · Grand Vin
-- Louis Roederer Cristal Brut 2005 — 原价 S$450 · Grand Vin
-- Glendronach 12YO Single Malt Whisky 0.70l · 700 ml — 原价 S$96 · Cornerstone
-- Aruma 2024 ([Bundle of 3]) — 原价 S$90 · Grand Vin
-- Laphroaig 10YO Single Malt Whisky 0.70l · 700 ml — 原价 S$83 · Cornerstone
-- Charly Nicolle, Chablis Per Aspera 2024 — 原价 S$63 · Pivene
-- Cape Mentelle Grey Label Cabernet Sauvignon 2022 — 原价 S$44 · Bottles & Bottles
-- Cape Mentelle Grey Label Cabernet Sauvignon 2022 — 原价 S$44 · Bottles & Bottles
+## 下架（3）
+- Stranger and Sons Gin 0.70l · 700 ml — 原价 S$88 · Cornerstone
+- Chateau de Beauregard Pouilly Fuisse Vignes Blanche 2016 — 原价 S$78 · Ponti
+- Lillet ROUGE · 700 ml — 原价 S$41 · Cornerstone
 
-## 涨价（34）
-- Screaming Eagle (OWC) 2 bottles 2018：S$11,325 → **S$18,800**（+66%）
-- Faiveley Meursault 1er Cru "Blagny" 2024：S$135 → **S$170**（+26%）
-- Screaming Eagle Oakville, Napa Valley, USA 2018：S$5,663 → **S$6,873**（+21%）
-- Chateau du Courlat Lussac-St-Emilion 2019 (1500ml) · 1.5 L：S$119 → **S$142**（+19%）
-- Chateau de Seguin Cuvee Prestige 2018 (1500ml) · 1.5 L：S$88 → **S$105**（+19%）
-- Chateau Boutisse St-Emilion Grand Cru 2019 · 1.5 L：S$145 → **S$173**（+19%）
-- Domaine du Pere Caboche Chateauneuf-du-Pape Rouge 2022 (1500ml) · 1.5 L：S$135 → **S$161**（+19%）
-- Altesino Brunello di Montalcino 2013 (1500ml) · 1.5 L：S$239 → **S$285**（+19%）
-- Grgich Hills Estate Cabernet Sauvignon 2020 (1500ml) · 1.5 L：S$292 → **S$348**（+19%）
-- Comte Armand Pommard 1C Clos des Epeneaux Monopole 2012 (1500ml) 2001 · 1.5 L：S$544 → **S$648**（+19%）
-- Silver Oak Napa Valley Cabernet Sauvignon 2017 (1500ml) · 1.5 L：S$544 → **S$648**（+19%）
-- Chateau Montelena Estate Cabernet Sauvignon 2006 (1500ml) · 1.5 L：S$675 → **S$804**（+19%）
-- Chateau Montelena Estate Cabernet Sauvignon 2009 (1500ml) · 1.5 L：S$675 → **S$804**（+19%）
-- Palazzo Brunello di Montalcino 2017 (1500ml) · 1.5 L：S$173 → **S$206**（+19%）
-- J.F. Mugnier Nuits-Saint-Georges 1C Clos de la Marechale Rouge 2017 (1500ml) 2007 · 1.5 L：S$755 → **S$899**（+19%）
-- Chateau Leoville Barton 2015 (1500ml) · 1.5 L：S$399 → **S$475**（+19%）
-- Campogiovanni IL Quercione Brunello di Montalcino Riserva 1999 (1500ml) · 1.5 L：S$405 → **S$482**（+19%）
-- J.F. Mugnier Nuits-Saint-Georges 1C Clos de la Marechale Rouge 2018 (1500ml) 2008 · 1.5 L：S$795 → **S$946**（+19%）
-- Shafer Hillside Select Cabernet Sauvignon 2019 (1500ml) · 1.5 L：S$927 → **S$1,103**（+19%）
-- Shafer Hillside Select Cabernet Sauvignon 2021 (1500ml) · 1.5 L：S$927 → **S$1,103**（+19%）
-- Chateau Leoville Barton 2008 (1500ml) · 1.5 L：S$353 → **S$420**（+19%）
-- Ellena Giuseppe Barolo di La Morra 2017 (1500ml) · 1.5 L：S$137 → **S$163**（+19%）
-- Grgich Hills Estate Cabernet Sauvignon 2011 (1500ml)-Stained Label · 1.5 L：S$485 → **S$577**（+19%）
-- Domaine de la Janasse Chateauneuf-du-Pape Chaupin 2019 (1500ml) · 1.5 L：S$259 → **S$308**（+19%）
-- Laurent Ponsot Bourgogne Cuvee Perce Neige Blanc 2017 (1500ml) · 1.5 L：S$164 → **S$195**（+19%）
-- Ellena Giuseppe Barolo di La Morra 2015 (1500ml) · 1.5 L：S$143 → **S$170**（+19%）
-- Bodega Numanthia Toro 2013 (1500ml) · 1.5 L：S$223 → **S$265**（+19%）
-- Palazzo Rosso di Montalcino DOC 2015 (1500ml) · 1.5 L：S$117 → **S$139**（+19%）
-- Chateau Prieure Lichine 2007 - · 1.5 L：S$200 → **S$232**（+16%）
-- Cheval Blanc 2022：S$1,035 → **S$1,180**（+14%）
-- Faiveley Nuits-Saint-Georges 1er Cru "Les Porets St-Georges" 2024：S$126 → **S$140**（+11%）
-- Faiveley Chambolle-Musigny 1er Cru Les Fuees 2024：S$200 → **S$220**（+10%）
-- Henri Perrot-Minot Mazoyeres Chambertin Grand Cru 2019：S$648 → **S$700**（+8%）
-- Chateau Gazin 2015：S$180 → **S$190**（+6%）
+## 涨价（24）
+- Sena Aconcagua Valley, Chile 2019：S$183 → **S$312**（+71%）
+- Dom Perignon Luminous 2009：S$384 → **S$631**（+64%）
+- Duval Leroy Blanc de Blancs Brut Millesime Champagne 2008：S$111 → **S$171**（+54%）
+- Ch Mouton Rothschild 2006：S$788 → **S$1,179**（+50%）
+- Ployez Jacquemart CuveeLiesse D Harbonville Champagne 2000：S$216 → **S$315**（+46%）
+- Krug Grande Cuvee NV Champagne (174 Edition)：S$329 → **S$466**（+42%）
+- Dom Perignon Champagne w/Box 2018：S$269 → **S$375**（+39%）
+- Pol Roger Sir Winston Churchill Champagne 1998 1.5L · 1.5 L：S$1,083 → **S$1,418**（+31%）
+- Lanson Noble Cuvee Brut Vintage 2002 Champagne：S$185 → **S$238**（+29%）
+- De Venoge Tour Eiffel Cuvee (130th Anniversary Edition) NV：S$111 → **S$134**（+21%）
+- Chateau Ducru Le Petit Ducru de Ducru-Beaucaillou 2021：S$80 → **S$96**（+20%）
+- Dom Perignon Damien Hirst 2018：S$347 → **S$413**（+19%）
+- Dom Perignon Luminous 2008：S$490 → **S$571**（+17%）
+- Ployez Jacquemart Extra Quality Brut Champagne 1.5l · 1.5 L：S$135 → **S$155**（+15%）
+- Ployez Jacquemart Extra Quality Brut Blanc De Blanc Champagne：S$75 → **S$86**（+15%）
+- Heitz Lot C-91 Sauvignon Blanc 2021：S$153 → **S$175**（+14%）
+- Dom Perignon Rose 2000：S$628 → **S$715**（+14%）
+- Dom Perignon Rose 2000：S$628 → **S$712**（+13%）
+- Palmer & Co Rose Solera NV Champagne：S$113 → **S$125**（+11%）
+- Domaine de la Vougeraie Nuits St-George Les Corvees Pagets 2017：S$153 → **S$165**（+8%）
+- Pol Roger Sir Winston Churchill Champagne 1999 1.5L · 1.5 L：S$973 → **S$1,010**（+4%）
+- Chateau Leoville Poyferre St-Julien 2015：S$212 → **S$218**（+3%）
+- Laurent Perrier Brut NV Champagne：S$73 → **S$75**（+3%）
+- De Venoge Louis XV Brut Champagne 2014：S$326 → **S$326**（+0%）
 
-## 降价（4）
-- Giuseppe Quintarelli, Alzero Cabernet Franc 2013：S$872 → **S$610**（-30%）
-- Giuseppe Quintarelli, Amarone della Valpolicella Classico 2018：S$682 → **S$503**（-26%）
-- Hennessy Paradis Cognac · 700 ml：S$2,489 → **S$1,889**（-24%）
-- Dal Forno, Amarone della Valpolicella Monte Lodoletta 2017：S$516 → **S$420**（-19%）
+## 降价（32）
+- Sette Ponti Orma 2012：S$151 → **S$78**（-48%）
+- Sette Ponti Orma 2014：S$144 → **S$84**（-42%）
+- Sette Ponti Orma 2013：S$151 → **S$98**（-35%）
+- Domaine Vincent Pinard Sancerre Cuvee Flores 2019：S$65 → **S$51**（-22%）
+- Trimbach Gewurztraminer Reserve 2016：S$80 → **S$63**（-21%）
+- M Chapoutier Chateauneuf-du-Pape Barbe Rac 2021：S$198 → **S$156**（-21%）
+- Domaine du Pere Caboche Chateauneuf-du-Pape Blanc 2022：S$85 → **S$67**（-21%）
+- Domaine du Pere Caboche Cotes du Rhone Rouge 2018：S$52 → **S$41**（-21%）
+- Maison E. Guigal Condrieu 2021：S$123 → **S$97**（-21%）
+- Chateau de Beaucastel Chateauneuf-du-Pape 2012：S$223 → **S$176**（-21%）
+- Domaine Weinbach Pinot Noir Clos des Capucin 2023：S$95 → **S$75**（-21%）
+- Maison Guigal Cote Rotie Chateau Ampuis 2018：S$228 → **S$180**（-21%）
+- Georges Vernay Viognier Le Pied de Samson 2019：S$145 → **S$115**（-21%）
+- Jean-Luc Jamet Cote du Rhone L'Enclave Rouge 2022：S$78 → **S$62**（-21%）
+- Domaine Weinbach Riesling Clos des Capucins Cuvee Theo 2023：S$78 → **S$62**（-21%）
+- Domaine du Pere Caboche Chateauneuf-du-Pape Blanc 2019：S$83 → **S$66**（-20%）
+- Domaine du Pere Caboche Chateauneuf-du-Pape Rouge 2023 (375ml) · 375 ml：S$49 → **S$39**（-20%）
+- Domaine du Pere Caboche Cotes du Rhone Rouge 2021：S$49 → **S$39**（-20%）
+- Sette Ponti Orma 2020：S$113 → **S$90**（-20%）
+- Domaine Alain Voge Cotes du Rhone Les Peyrouses 2012：S$69 → **S$55**（-20%）
+- Domaine du Pere Caboche Le Petit Caboche Rouge 2021：S$45 → **S$36**（-20%）
+- Paul Jaboulet Aine Hermitage La Chapelle 2011：S$298 → **S$244**（-18%）
+- Sette Ponti Orma 2019：S$165 → **S$136**（-18%）
+- Le Clos du Caillou Chateauneuf-du-Pape 2017：S$88 → **S$74**（-16%）
+- Domaine du Pere Caboche Le Petit Caboche IGP Vaucluse Rose 2018：S$36 → **S$31**（-14%）
+- Domaine de la Janasse Chateauneuf-du-Pape Chaupin 2012：S$142 → **S$125**（-12%）
+- Kistler Chardonnay Les Noisetiers Russian River Valley 2024：S$169 → **S$149**（-12%）
+- Chateau Lafite Rothschild 2012：S$1,232 → **S$1,125**（-9%）
+- Cloudy Bay Sauvignon Blanc 2025：S$63 → **S$58**（-8%）
+- Perrier Jouet Brut NV Champagne：S$80 → **S$75**（-6%）
+- Mayacamas Merlot Mount Veeder 2019：S$165 → **S$164**（-1%）
+- Kistler Chardonnay Durell Vineyard 2011：S$289 → **S$288**（-0%）
 
-## 库存变动（36）
-- Alain Hudelot-Noellat Romanee St Vivant Grand Cru 2024：有货 → **售罄**
-- Kopke, 50 Year Old Tawny Port NV：有货 → **售罄**
-- Chateau Pichon Longueville Baron Pauillac 2007：有货 → **售罄**
-- Leoville Barton - Saint Julien 2015：有货 → **售罄**
-- Domaine Harmand Geoffroy Gevrey-Chambertin Vieilles Vignes 2021：有货 → **售罄**
-- Chateau Rauzan Segla Margaux 2017：有货 → **售罄**
-- Chateau Rauzan Segla Margaux 2017：有货 → **售罄**
-- Chateau Talbot Saint Julien Grand Cru Classe 2020：有货 → **售罄**
-- Vincent Girardin Volnay 1er Cru Les Santenots 2020：有货 → **售罄**
-- Nicolas Potel Puligny Montrachet Blanc 2023：有货 → **售罄**
-- Nicolas Potel Puligny Montrachet Blanc 2023：有货 → **售罄**
-- Marcoux, Chateauneuf du Pape Blanc 2023：有货 → **售罄**
-- Remoissenet Gevrey Chambertin 2021：有货 → **售罄**
-- Bruno Colin, Bourgogne Rose Brunelly 2022：有货 → **售罄**
-- Albert Bichot Beaune 1Er Cru Clos Les Bressandes Domaine Du Pavillon Rouge 2022：有货 → **售罄**
-- Albert Bichot Beaune 1Er Cru Clos Les Bressandes Domaine Du Pavillon Rouge 2022：有货 → **售罄**
-- Lafaurie-Peyraguey 2012：有货 → **售罄**
-- Chateau Du Domaine De L`Eglise Pomerol 2018：有货 → **售罄**
-- Chateau Du Domaine De L`Eglise Pomerol 2018：有货 → **售罄**
-- Chateau Du Domaine De L`Eglise Pomerol 2018：有货 → **售罄**
-- Leeuwin Estate Prelude Vineyards Chardonnay 2024：有货 → **售罄**
-- Rieussec 375ml 2023 · 375 ml：有货 → **售罄**
-- Bodega Garzon Albarino Reserva 2022：有货 → **售罄**
-- Folklore Shiraz 2023：有货 → **售罄**
-- Kozaemon Junmai Yuzu Sake · 720 ml：有货 → **售罄**
-- Overstone Sauvignon Blanc 2025：有货 → **售罄**
-- Duca Di Saragnano Chianti DOCG 2025：有货 → **售罄**
-- Sant'Orsola Lambrusco Dell'Emilia Rosso：有货 → **售罄**
-- Almaviva, EPU 2023：有货 → **限量/询价**
-- Ployez Jacquemart Extra Quality Brut Blanc De Blanc Champagne：有货 → **限量/询价**
-- Bivrost Vodka 0.50l · 500 ml：有货 → **限量/询价**
-- Astoria LUXURY KINGDOM Gold：有货 → **限量/询价**
-- Chateau Brane Cantenac Margaux 2012：售罄 → **有货**
-- Disznoko Aszu 5 Puttonoyos Tokaji 2014 · 500 ml：售罄 → **有货**
-- Leeuwin Estate Prelude Vineyards Chardonnay 2023：售罄 → **有货**
-- CHARLES MIGNON Premium Reserve Champagne Brut：售罄 → **有货**
+## 库存变动（25）
+- Henriot Champagne Rose Brut Millesime 2012：有货 → **售罄**
+- Champagne Gosset Grande Reserve Blanc：有货 → **售罄**
+- Champagne Gosset Grande Reserve Blanc：有货 → **售罄**
+- Cuvelier Los Andes Grand Malbec 2019/2020：有货 → **售罄**
+- Cuvelier Los Andes Grand Malbec 2019/2020：有货 → **售罄**
+- Badia a Coltibuono, Vin Santo Del Chianti Classico 2014 · 375 ml：有货 → **售罄**
+- Lapostolle Apalta 2023：有货 → **售罄**
+- Marques De Vitoria Grand Reserva Rioja 2018：有货 → **售罄**
+- Marques De Vitoria Grand Reserva Rioja 2018：有货 → **售罄**
+- Chateau Des Laurets Baron Edmond De Rothschild 2019：有货 → **售罄**
+- Chateau Des Laurets Baron Edmond De Rothschild 2019：有货 → **售罄**
+- The Hidden Sea Shiraz 2021：有货 → **售罄**
+- Terraced Classic Range Cabernet Sauvignon 2023：有货 → **售罄**
+- Rieussec 2009：有货 → **限量/询价**
+- Almaviva 2015 · 1.5 L：售罄 → **有货**
+- Glenfiddich Single Malt Whisky Gran Reserva 21Yrs CNY 2027 · 700 ml：售罄 → **有货**
+- Chateau Moulin Riche 2018 + Chateau Leoville Poyferre 2014 Case of 2：售罄 → **有货**
+- Silver Oak Napa Valley Cabernet Sauvignon 2020：售罄 → **有货**
+- Glenfiddich Single Malt Whisky CNY 2027 Gift Pack 18Yrs · 700 ml：售罄 → **有货**
+- Macallan 12YO TRIPLE CASK Single Malt Whisky 0.70l · 700 ml：限量/询价 → **有货**
+- Louis Roederer Brut Rose (Gift Box) 2017：售罄 → **有货**
+- Glenfiddich Single Malt Whisky CNY 2027 Gift Pack 15Yrs · 700 ml：售罄 → **有货**
+- Domaine Vincent Dampt Chablis 1ER Cru Vaillons 2022：售罄 → **有货**
+- Benanti Contrada Monte Serra Etna Rosso DOC 2018：售罄 → **有货**
+- Donnafugata, Ben Rye Passito 2023 · 375 ml：售罄 → **有货**
 
 ## 新增评分（0）
 - 无
 
 ## 其他变动（3）
-- Ch Pontet Canet 2014：来源 1855+Ponti+Vinum → Ponti+Vinum
-- Cheval Blanc 2022：来源 Cornerstone+Crystal+Winehours → 1855+Cornerstone+Crystal+Winehours
-- Henri Perrot-Minot Mazoyeres Chambertin Grand Cru 2019：来源 Wine Culture → Grand Vin+Wine Culture
+- Ch Mouton Rothschild 2006：来源 Crystal+Wine Culture → 1855+Crystal+Wine Culture
+- Chateau Lafite Rothschild 2012：来源 Cornerstone+Winehours+Wines Online → Winehours+Wines Online
+- Chateau Leoville Poyferre St-Julien 2015：来源 Ponti+Winehours → 1855+Ponti+Winehours
 
 ## 中文名
-- 词典外、暂用规则翻译的酒名：665 个（见 data/zh_missing.json）
+- 词典外、暂用规则翻译的酒名：666 个（见 data/zh_missing.json）
 
 ## 图片
-- 图库共 14,105 张，其中已去除评分标 912 张
+- 图库共 14,107 张，其中已去除评分标 912 张
 
-来源数量：Pivene 1,194→1,193，Crystal 1,103→1,103，Cornerstone 1,697→1,695，Grand Vin 1,739→1,746，Vinum 1,821→1,821，Wine Culture 1,967→1,967，1855 1,492→1,494，Angra 905→905，Wine Connection 339→340，Straits Wine 205→205，Wines Online 1,512→1,512，Wines Wholesales 2,425→2,425，Ponti 1,203→1,203，Winehours 1,357→1,357，Bottles & Bottles 1,043→1,041
+来源数量：Pivene 1,193→1,193，Crystal 1,103→1,103，Cornerstone 1,695→1,692，Grand Vin 1,746→1,746，Vinum 1,821→1,821，Wine Culture 1,967→1,967，1855 1,494→1,496，Angra 905→905，Wine Connection 340→340，Straits Wine 205→205，Wines Online 1,512→1,512，Wines Wholesales 2,425→2,425，Ponti 1,203→1,203，Winehours 1,357→1,357，Bottles & Bottles 1,041→1,041
