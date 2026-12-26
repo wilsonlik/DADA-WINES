@@ -1,455 +1,151 @@
 {
- "date": "2026-12-26",
- "total": 18417,
- "total_prev": 18418,
+ "date": "2026-12-27",
+ "total": 18420,
+ "total_prev": 18417,
  "added": [
   {
-   "name": "Chateau Pichon Longueville Baron Pauillac 2004",
-   "price": 348.0,
-   "stock": "有货",
-   "sources": [
-    "1855"
-   ]
-  },
-  {
-   "name": "Le Petit Haut Lafitte Pessac-Leognan 2019",
-   "price": 75.0,
-   "stock": "有货",
-   "sources": [
-    "1855"
-   ]
-  },
-  {
-   "name": "Tempo D'Angelus 2019",
-   "price": 58.0,
-   "stock": "有货",
-   "sources": [
-    "1855"
-   ]
-  },
-  {
-   "name": "Bouchard Pere & Fils Clos de Vougeot Grand Cru 2008",
-   "price": 428.0,
-   "stock": "有货",
-   "sources": [
-    "1855"
-   ]
-  },
-  {
-   "name": "Ryder Estate Chardonnay 2021",
-   "price": 56.0,
-   "stock": "售罄",
-   "sources": [
-    "wineconn"
-   ]
-  }
- ],
- "removed": [
-  {
-   "name": "Schild Estate Barossa Valley Merlot 2019",
-   "price": 55.0,
-   "sources": [
-    "winesonl"
-   ]
-  },
-  {
-   "name": "Schild Estate Edgar Schild Reserve Old Bush Vine Grenache 2020",
-   "price": 72.0,
-   "sources": [
-    "winesonl"
-   ]
-  },
-  {
-   "name": "Schild Estate Old & Survivor Vine Grenache 2019",
-   "price": 59.0,
-   "sources": [
-    "winesonl"
-   ]
-  },
-  {
    "name": "Ch Canon la Gaffeliere 2018",
-   "price": 170.0,
+   "price": 140.0,
+   "stock": "有货",
    "sources": [
     "crystal"
    ]
   },
   {
    "name": "Ch Chauvin 2018",
-   "price": 80.0,
+   "price": 65.0,
+   "stock": "有货",
    "sources": [
     "crystal"
    ]
   },
   {
    "name": "Ch Phelan Segur 2018",
-   "price": 120.0,
+   "price": 98.0,
+   "stock": "有货",
    "sources": [
     "crystal"
    ]
   }
  ],
+ "removed": [],
  "price_up": [
   {
-   "name": "Antinori TIGNANELLO 2008",
-   "old": 343.0,
-   "new": 408.0,
-   "pct": 19.0
-  },
-  {
-   "name": "Antinori Tignanello 2021",
-   "old": 298.0,
-   "new": 377.0,
-   "pct": 26.5
-  },
-  {
-   "name": "Antinori Tignanello IGT 2018",
-   "old": 284.0,
-   "new": 338.0,
-   "pct": 19.0
-  },
-  {
-   "name": "Antinori Tignanello IGT 2022",
-   "old": 290.0,
-   "new": 367.0,
-   "pct": 26.6
-  },
-  {
-   "name": "Castello di Ama L'Apparita Toscana IGT 2015",
-   "old": 381.0,
-   "new": 465.0,
-   "pct": 22.0
-  },
-  {
-   "name": "Felsina Fontalloro Toscana IGT 2017",
-   "old": 102.0,
-   "new": 129.0,
-   "pct": 26.5
-  },
-  {
-   "name": "Luce Brunello di Montalcino 2020",
-   "old": 180.0,
-   "new": 198.0,
-   "pct": 10.0
-  },
-  {
-   "name": "Marchesi Antinori Tignanello IGT 2016",
-   "old": 375.0,
-   "new": 396.0,
-   "pct": 5.6
-  },
-  {
-   "name": "Ornellaia Bolgheri DOC 2012",
-   "old": 312.0,
-   "new": 371.0,
-   "pct": 18.9
-  },
-  {
-   "name": "Ornellaia Bolgheri DOC 2015",
-   "old": 402.0,
-   "new": 478.0,
-   "pct": 18.9
-  },
-  {
-   "name": "San Felice Vigorello Toscana IGT 1997",
-   "old": 97.0,
-   "new": 123.0,
-   "pct": 26.8
-  },
-  {
-   "name": "Tenuta Luce Brunello di Montalcino DOCG 2010",
-   "old": 192.0,
-   "new": 213.0,
-   "pct": 10.9
-  },
-  {
-   "name": "Tenuta San Guido Guidalberto 2008",
-   "old": 110.0,
-   "new": 139.0,
-   "pct": 26.4
-  },
-  {
-   "name": "Tenuta San Guido Guidalberto 2012",
-   "old": 102.0,
-   "new": 129.0,
-   "pct": 26.5
-  },
-  {
-   "name": "Tenuta San Guido Sassicaia 2009",
-   "old": 579.0,
-   "new": 658.0,
-   "pct": 13.6
-  },
-  {
-   "name": "Tenuta San Guido Sassicaia 2013",
-   "old": 560.0,
-   "new": 622.0,
-   "pct": 11.1
-  },
-  {
-   "name": "Tenuta San Guido Sassicaia 2014",
-   "old": 464.0,
-   "new": 540.0,
-   "pct": 16.4
-  },
-  {
-   "name": "Tenuta San Guido Sassicaia 2015",
-   "old": 679.0,
-   "new": 680.0,
-   "pct": 0.1
-  },
-  {
-   "name": "Tenuta San Guido Sassicaia 2017",
-   "old": 409.0,
-   "new": 465.0,
-   "pct": 13.7
-  },
-  {
-   "name": "Tenuta San Guido, Sassicaia 2022",
-   "old": 495.0,
-   "new": 530.0,
-   "pct": 7.1
-  },
-  {
-   "name": "Tenuta dell'Ornellaia Bolgheri DOC Rosso Le Serre Nuove 2015",
-   "old": 96.0,
-   "new": 122.0,
-   "pct": 27.1
-  },
-  {
-   "name": "Tenuta dell'Ornellaia Bolgheri DOC Rosso Le Serre Nuove 2017",
-   "old": 97.0,
-   "new": 123.0,
-   "pct": 26.8
-  },
-  {
-   "name": "Tenuta dell'Ornellaia Bolgheri DOC Rosso Le Serre Nuove 2018",
-   "old": 85.0,
-   "new": 108.0,
-   "pct": 27.1
-  },
-  {
-   "name": "Tenuta di Biserno \"Il Pino di Biserno\" 2010",
-   "old": 119.0,
-   "new": 150.0,
-   "pct": 26.1
-  }
- ],
- "price_down": [
-  {
-   "name": "Ch Mouton Rothschild 2006",
-   "old": 1179.0,
-   "new": 885.0,
-   "pct": -24.9
-  },
-  {
-   "name": "Chateau Langoa Barton St-Julien 2017",
-   "old": 122.0,
-   "new": 99.0,
-   "pct": -18.9
-  },
-  {
-   "name": "Cheval Blanc 2022",
-   "old": 1180.0,
-   "new": 1035.0,
-   "pct": -12.3
-  },
-  {
    "name": "D'Issan - Margaux 2018",
-   "old": 120.0,
-   "new": 93.0,
-   "pct": -22.5
-  },
-  {
-   "name": "Lafite Rothschild 1970",
-   "old": 1950.0,
-   "new": 1750.0,
-   "pct": -10.3
-  },
-  {
-   "name": "Mouton Rothschild 2022",
-   "old": 1180.0,
-   "new": 1097,
-   "pct": -7.0
-  },
-  {
-   "name": "Domaine Harmand Geoffroy Mazis-Chambertin Grand Cru 2021",
-   "old": 598.0,
-   "new": 498.0,
-   "pct": -16.7
-  },
-  {
-   "name": "Domaine Jacques-Frederic Mugnier Clos de la Marechale Nuits-St-Georges Premier Cru 2021",
-   "old": 368.0,
-   "new": 338.0,
-   "pct": -8.2
-  },
-  {
-   "name": "Domaine Roux Pere & Fils Vougeot Les Petits Vougeots Premier Cru 2021",
-   "old": 175.0,
-   "new": 145.0,
-   "pct": -17.1
-  },
-  {
-   "name": "Vignoble des Cabottes Savigny-Les-Beaune Les Lavieres Premier Cru 2023",
-   "old": 112.0,
-   "new": 92.0,
-   "pct": -17.9
-  },
-  {
-   "name": "Paul Jaboulet Aine Evidence Par Caroline Rouge 2011",
-   "old": 65.0,
-   "new": 49.0,
-   "pct": -24.6
-  },
-  {
-   "name": "Trimbach Pinot Gris Reserve 2018",
-   "old": 55.0,
-   "new": 46.0,
-   "pct": -16.4
-  },
-  {
-   "name": "Domaine William Fevre Chablis Bougros Grand Cru 2020",
-   "old": 158.0,
-   "new": 129.0,
-   "pct": -18.4
-  },
-  {
-   "name": "Comte de La Perriere Sancerre Silex 2023",
-   "old": 69.0,
-   "new": 62.0,
-   "pct": -10.1
-  },
-  {
-   "name": "Moulin Touchais Coteaux du Layon 1980",
-   "old": 99.0,
-   "new": 78.0,
-   "pct": -21.2
-  },
-  {
-   "name": "Henriot Champagne Cuvee Hemera 2013",
-   "old": 255.0,
-   "new": 218.0,
-   "pct": -14.5
+   "old": 93.0,
+   "new": 98.0,
+   "pct": 5.4
   }
  ],
+ "price_down": [],
  "stock_changes": [
   {
-   "name": "Beychevelle 2022 (Ex-Chateau)",
-   "old": "有货",
-   "new": "限量/询价"
+   "name": "CALABRIA 3 Bridges Shiraz 2024",
+   "old": "售罄",
+   "new": "有货"
   },
   {
-   "name": "Ch Cantemerle 2020",
+   "name": "Glaetzer Anaperenna Shiraz Cabernet Sauvignon 2022",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "Chateau Cos D'Estournel St-Estephe 2006",
-   "old": "售罄",
-   "new": "有货"
-  },
-  {
-   "name": "Chateau Rauzan Segla Margaux 2017",
-   "old": "售罄",
-   "new": "有货"
-  },
-  {
-   "name": "Les Fiefs de Lagrange 2016",
+   "name": "Chateau Mazails Medoc Cru Bourgeois 2021",
    "old": "有货",
    "new": "售罄"
   },
   {
    "name": "Les Hauts de Croix de Labrie Saint Emilion Grand Cru, Bordeaux 2022",
-   "old": "有货",
-   "new": "售罄"
+   "old": "售罄",
+   "new": "有货"
   },
   {
-   "name": "Chateau Maucoil Chateauneuf Du Pape Tradition 2023",
-   "old": "有货",
-   "new": "售罄"
+   "name": "Le Grand Mechant Loup Pic Saint Loup, Languedoc AOC 2024",
+   "old": "售罄",
+   "new": "有货"
   },
   {
-   "name": "Chateau Maucoil Chateauneuf Du Pape Tradition 2023",
+   "name": "Domaine Giraud Chateauneuf du Pape \"Les Galimardes\" 2019",
    "old": "有货",
    "new": "售罄"
-  },
-  {
-   "name": "Clos Des Papes Chateauneuf Du Pape 2013 1.5L · 1.5 L",
-   "old": "有货",
-   "new": "限量/询价"
   },
   {
    "name": "Domaine de Ferrand Chateauneuf du Pape 2018",
-   "old": "有货",
-   "new": "限量/询价"
-  },
-  {
-   "name": "Vidal Fleury Chateauneuf Du Pape Rouge 2022",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Vidal Fleury Chateauneuf Du Pape Rouge 2022",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Vidal Fleury La Chatillonne Cote Rotie 2019",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Vidal Fleury La Chatillonne Cote Rotie 2019",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Biscardo Enigma Sangiovese Rubicone Apassimento 2024",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Prunotto Barolo 2021",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Zeni Amarone Della Valpolicella Barriques 2019",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Zeni Amarone Della Valpolicella Barriques 2019",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "DUKE'S VINEYARD Magpie Hill Reserve Riesling 2022",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Domaine de L'Arlot Clos des Forets Saint-Georges Premier Cru 2022",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "SELBACH-OSTER Zeltinger Schlossberg Riesling Kabinett 2024",
-   "old": "有货",
-   "new": "售罄"
-  },
-  {
-   "name": "Astoria LUXURY KINGDOM Gold",
    "old": "限量/询价",
    "new": "有货"
   },
   {
-   "name": "Bruno Paillard Assemblage 2015",
+   "name": "Biscardo Enigma Sangiovese Rubicone Apassimento 2024",
+   "old": "售罄",
+   "new": "有货"
+  },
+  {
+   "name": "Duca Di Saragnano Chianti DOCG 2025",
+   "old": "售罄",
+   "new": "有货"
+  },
+  {
+   "name": "Glaetzer Anaperenna Shiraz Cabernet Sauvignon 2022",
    "old": "有货",
    "new": "售罄"
   },
   {
-   "name": "Domaine Couamais Cuvee Reserve La Reserve Brut Aop Vouvray",
+   "name": "WILLIAM FEVRE Espino Gran Reserva 2024",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Camille de Labrie Chardonnay 2023",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Ackerman Zero Alcohol Blanc",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Ackerman Zero Alcohol Blanc",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Ackerman Zero Alcohol Rose",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Louis Perdrier 'Excellence' Brut Rose",
+   "old": "售罄",
+   "new": "有货"
+  },
+  {
+   "name": "Ackerman Zero Alcohol Rose",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Hibiki 17 Year Old · 700 ml",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Hibiki 21 Year Old · 700 ml",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Aramasa, Private Lab Hinotori Junmai Kijoshu Ginjo (Sun Bird) NV · 720 ml",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Ackerman Zero Alcohol Blanc",
+   "old": "有货",
+   "new": "售罄"
+  },
+  {
+   "name": "Ackerman Zero Alcohol Rose",
    "old": "有货",
    "new": "售罄"
   }
@@ -457,28 +153,20 @@
  "rating_added": [],
  "other": [
   {
-   "name": "Chateau Branaire Ducru 2018",
-   "change": "来源 Crystal+Ponti → Ponti"
-  },
-  {
-   "name": "Chateau Rauzan Segla Margaux 2017",
-   "change": "来源 Bottles & Bottles → 1855+Bottles & Bottles"
-  },
-  {
-   "name": "Cheval Blanc 2006",
-   "change": "来源 1855+Cornerstone+Grand Vin+Straits Wine → 1855+Grand Vin+Straits Wine"
+   "name": "Ch Branaire Ducru 2018",
+   "change": "来源 Ponti → Crystal+Ponti"
   },
   {
    "name": "D'Issan - Margaux 2018",
-   "change": "来源 Crystal+Pivene → Pivene"
+   "change": "来源 Pivene → Crystal+Pivene"
   },
   {
    "name": "Grand Puy Lacoste - Pauillac 2018",
-   "change": "来源 Crystal+Pivene → Pivene"
+   "change": "来源 Pivene → Crystal+Pivene"
   },
   {
    "name": "Domaine de Ferrand Chateauneuf du Pape 2018",
-   "change": "来源 Cornerstone+Crystal → Cornerstone"
+   "change": "来源 Cornerstone → Cornerstone+Crystal"
   }
  ],
  "status": {
@@ -486,97 +174,97 @@
    "ok": true,
    "rows": 1193,
    "previous": 1193,
-   "ts": "2026-12-25T23:23:48"
+   "ts": "2026-12-26T22:41:13"
   },
   "cw_all": {
    "ok": true,
-   "rows": 1101,
-   "previous": 1108,
-   "ts": "2026-12-25T23:25:02"
+   "rows": 1108,
+   "previous": 1101,
+   "ts": "2026-12-26T22:42:30"
   },
   "cs_all": {
    "ok": true,
    "rows": 1704,
-   "previous": 1705,
-   "ts": "2026-12-25T23:31:45"
+   "previous": 1704,
+   "ts": "2026-12-26T22:49:23"
   },
   "cs_types": {
    "ok": true,
    "rows": 106,
    "previous": 106,
-   "ts": "2026-12-25T23:31:45"
+   "ts": "2026-12-26T22:49:23"
   },
   "gv_all": {
    "ok": true,
    "rows": 1747,
    "previous": 1747,
-   "ts": "2026-12-25T23:31:50"
+   "ts": "2026-12-26T22:49:32"
   },
   "vinum_all": {
    "ok": false,
    "rows": 0,
    "previous": 1821,
-   "ts": "2026-12-25T23:31:51"
+   "ts": "2026-12-26T22:49:33"
   },
   "wc_all": {
    "ok": true,
    "rows": 1967,
    "previous": 1967,
-   "ts": "2026-12-25T23:32:38"
+   "ts": "2026-12-26T22:50:21"
   },
   "sh_1855": {
    "ok": true,
    "rows": 1728,
-   "previous": 1723,
-   "ts": "2026-12-25T23:32:46"
+   "previous": 1728,
+   "ts": "2026-12-26T22:50:29"
   },
   "sh_straits": {
    "ok": true,
    "rows": 214,
    "previous": 214,
-   "ts": "2026-12-25T23:32:46"
+   "ts": "2026-12-26T22:50:30"
   },
   "sh_wineconn": {
    "ok": true,
    "rows": 472,
-   "previous": 471,
-   "ts": "2026-12-25T23:32:48"
+   "previous": 472,
+   "ts": "2026-12-26T22:50:32"
   },
   "sh_wholesale": {
    "ok": true,
    "rows": 2835,
    "previous": 2835,
-   "ts": "2026-12-25T23:33:01"
+   "ts": "2026-12-26T22:50:49"
   },
   "sh_winesonl": {
    "ok": true,
    "rows": 1753,
-   "previous": 1756,
-   "ts": "2026-12-25T23:33:09"
+   "previous": 1753,
+   "ts": "2026-12-26T22:50:58"
   },
   "sh_angra": {
    "ok": true,
    "rows": 931,
    "previous": 931,
-   "ts": "2026-12-25T23:33:14"
+   "ts": "2026-12-26T22:51:04"
   },
   "ponti_all": {
    "ok": true,
    "rows": 1204,
    "previous": 1204,
-   "ts": "2026-12-25T23:34:20"
+   "ts": "2026-12-26T22:52:02"
   },
   "bnb_all": {
    "ok": true,
    "rows": 1064,
    "previous": 1064,
-   "ts": "2026-12-25T23:49:07"
+   "ts": "2026-12-26T23:07:53"
   },
   "wh_all": {
    "ok": true,
    "rows": 1896,
    "previous": 1896,
-   "ts": "2026-12-25T23:34:49"
+   "ts": "2026-12-26T22:52:30"
   }
  }
 }
